@@ -231,7 +231,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
     updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
 
     lines = [
-        f"<b>🎯 {game_name.upper()} — TOP 10 DES ARMES MÉTA</b>",
+        f"<b>🎯 TOP 10 DES ARMES MÉTA — {game_name.upper()}</b>",
         f"🗓️ Mise à jour : {updated_at}",
         "",
         "━━━━━━━━━━━━━━━━━━",
@@ -261,24 +261,20 @@ def create_compact_description(game_name, weapons, alerts, page_url):
         code = build.get("shareCode") or "Non disponible"
         prefix = medals.get(rank, f"#{rank}")
 
-        if index > 0:
-            lines.extend(["", "━━━━━━━━━━━━━━━━━━", ""])
-
         lines.extend([
-            f"<b>{prefix} — {name}</b>",
-            f"<b>🏷️ Catégorie :</b> {tier}",
-            f"<b>🔧 Accessoires :</b>",
-            ", ".join(attachments) or "Non disponibles",
-            f"<b>🎮 Code :</b> <code>{code}</code>",
+            f"<b>{prefix} ARME : {name}</b>",
+            f"🏅 Catégorie : {tier}",
+            "",
+            "<b>🧩 ACCESSOIRES</b>",
+            *[f"• {attachment}" for attachment in attachments] if attachments else ["• Non disponibles"],
+            "",
+            f"<b>🔢 CODE : <code>{code}</code></b>",
+            "",
+            "━━━━━━━━━━━━━━━━━━",
+            "",
         ])
 
-    lines.extend([
-        "",
-        "━━━━━━━━━━━━━━━━━━",
-        "",
-        f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>',
-    ])
-
+    lines.append(f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>')
     return "<br/>".join(lines)
 
 def make_feed(game_slug, config, data, previous):
