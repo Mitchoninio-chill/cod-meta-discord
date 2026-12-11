@@ -3,7 +3,7 @@ name: Update COD Meta RSS
 
 on:
   schedule:
-    - cron: "15 12 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
