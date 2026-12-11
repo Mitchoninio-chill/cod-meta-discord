@@ -16,22 +16,19 @@ GAMES = {
         "name": "Warzone",
         "feed": "feed.xml",
         "data": "data/warzone.json",
-        "channel_title": "COD Meta - Warzone",
-        "normal_title": "COD Warzone - Top 10 des armes et configurations"
+        "title": "🔫 Warzone - Top 10"
     },
     "modernwarfare4": {
-        "name": "Modern Warfare 4 Multijoueur",
+        "name": "Modern Warfare 4",
         "feed": "feed-mw4.xml",
         "data": "data/modernwarfare4.json",
-        "channel_title": "COD Meta - Multijoueur",
-        "normal_title": "🔫 Modern Warfare 4 - Top 10 Multijoueur"
+        "title": "🔫 Modern Warfare 4 - Top 10"
     },
     "blackops7": {
-        "name": "Black Ops 7 Multijoueur",
+        "name": "Black Ops 7",
         "feed": "feed-bo7.xml",
         "data": "data/blackops7.json",
-        "channel_title": "COD Meta - Multijoueur",
-        "normal_title": "🔫 Black Ops 7 - Top 10 Multijoueur"
+        "title": "🔫 Black Ops 7 - Top 10"
     }
 }
 
@@ -48,9 +45,7 @@ def fetch_data(game_slug):
         data = json.loads(response.read().decode("utf-8"))
 
     if not isinstance(data.get("weapons"), list):
-        raise ValueError(
-            f"Données d'armes invalides pour {game_slug}"
-        )
+        raise ValueError(f"Données invalides pour {game_slug}")
 
     return data
 
@@ -67,12 +62,7 @@ def save_data(data, path):
     os.makedirs("data", exist_ok=True)
 
     with open(path, "w", encoding="utf-8") as file:
-        json.dump(
-            data,
-            file,
-            ensure_ascii=False,
-            indent=2
-        )
+        json.dump(data, file, ensure_ascii=False, indent=2)
 
 
 def rank_value(weapon):
@@ -89,7 +79,6 @@ def weapon_id(weapon):
 def get_attachments(weapon):
     build = weapon.get("build") or {}
     attachments = build.get("attachments") or []
-
     names = []
 
     for attachment in attachments:
@@ -147,9 +136,7 @@ def detect_changes(current, previous):
         name = weapon.get("name", "Arme")
 
         if key not in old_weapons:
-            alerts.append(
-                f"🆕 {name} entre dans le Top 10"
-            )
+            alerts.append(f"🆕 {name} entre dans le Top 10")
             continue
 
         old = old_weapons[key]
@@ -175,18 +162,14 @@ def detect_changes(current, previous):
             )
 
         else:
-            message = (
-                f"🔄 Configuration modifiée : {name}"
-            )
+            message = f"🔄 Configuration modifiée : {name}"
 
         alerts.append(message)
 
     for key, weapon in old_weapons.items():
         if key not in new_weapons:
-            name = weapon.get("name", "Arme")
-
             alerts.append(
-                f"❌ {name} sort du Top 10"
+                f"❌ {weapon.get('name', 'Arme')} sort du Top 10"
             )
 
     return alerts
@@ -210,12 +193,10 @@ def create_description(game_name, weapons, alerts, page_url):
         rank = weapon.get("rank", "?")
         name = weapon.get("name", "Arme")
         tier = weapon.get("tier", "?")
-
         attachments = get_attachments(weapon)
 
         build = weapon.get("build") or {}
         code = build.get("shareCode") or "Non disponible"
-
         url = weapon.get("url") or page_url
 
         lines.append(
@@ -234,11 +215,7 @@ def create_description(game_name, weapons, alerts, page_url):
 
 def make_feed(game_slug, config, data, previous):
     weapons = get_top_weapons(data)
-
-    alerts = detect_changes(
-        weapons,
-        previous
-    )
+    alerts = detect_changes(weapons, previous)
 
     game_info = data.get("game") or {}
     page_url = game_info.get("url") or "https://metaradar.gg/"
@@ -246,15 +223,12 @@ def make_feed(game_slug, config, data, previous):
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
 
-    ET.SubElement(channel, "title").text = (
-        config["channel_title"]
-    )
-
+    # Titre général identique pour éviter les répétitions MEE6.
+    ET.SubElement(channel, "title").text = "COD Meta"
     ET.SubElement(channel, "link").text = page_url
-
     ET.SubElement(channel, "description").text = (
-        f"Top 10 des armes et configurations - "
-        f"{config['name']}. Data by MetaRadar."
+        f"Classement des armes et configurations - {config['name']}. "
+        "Data by MetaRadar."
     )
 
     content = json.dumps(
@@ -276,19 +250,17 @@ def make_feed(game_slug, config, data, previous):
     if alerts:
         title = f"🚨 {config['name']} - META MODIFIÉE"
     else:
-        title = config["normal_title"]
+        title = config["title"]
 
     item = ET.SubElement(channel, "item")
 
     ET.SubElement(item, "title").text = title
 
-    ET.SubElement(item, "description").text = (
-        create_description(
-            config["name"],
-            weapons,
-            alerts,
-            page_url
-        )
+    ET.SubElement(item, "description").text = create_description(
+        config["name"],
+        weapons,
+        alerts,
+        page_url
     )
 
     ET.SubElement(item, "link").text = page_url
@@ -299,8 +271,8 @@ def make_feed(game_slug, config, data, previous):
         isPermaLink="false"
     ).text = guid
 
-    ET.SubElement(item, "pubDate").text = (
-        format_datetime(datetime.now(timezone.utc))
+    ET.SubElement(item, "pubDate").text = format_datetime(
+        datetime.now(timezone.utc)
     )
 
     ET.ElementTree(rss).write(
@@ -317,10 +289,7 @@ def main():
         print(f"\n--- {config['name']} ---")
 
         data = fetch_data(game_slug)
-
-        previous = load_previous(
-            config["data"]
-        )
+        previous = load_previous(config["data"])
 
         count, alerts = make_feed(
             game_slug,
@@ -329,10 +298,7 @@ def main():
             previous
         )
 
-        save_data(
-            data,
-            config["data"]
-        )
+        save_data(data, config["data"])
 
         print(f"Armes publiées : {count}")
         print(f"Changements détectés : {len(alerts)}")
@@ -341,7 +307,7 @@ def main():
         for alert in alerts:
             print(alert)
 
-    print("\nTous les flux COD ont été générés avec succès.")
+    print("\nTous les flux COD ont été générés.")
 
 
 if __name__ == "__main__":
