@@ -343,7 +343,7 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_version = "mee6-mw4-format-v8" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
+    guid_version = "mee6-mw4-format-v9" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
     guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
@@ -382,14 +382,32 @@ def make_feed(game_slug, config, data, previous):
     }
 
     if guid not in known_guids:
-        item = ET.SubElement(channel, "item")
-        ET.SubElement(item, "title").text = title
-        ET.SubElement(item, "description").text = description
-        ET.SubElement(item, "link").text = page_url
-        ET.SubElement(item, "guid", isPermaLink="false").text = guid
-        ET.SubElement(item, "pubDate").text = format_datetime(
-            datetime.now(timezone.utc)
-        )
+        if game_slug == "modernwarfare4":
+            # Deux messages pour rester sous la limite d'un embed Discord.
+            publication_parts = [
+                (weapons[:5], "PARTIE 1/2", alerts),
+                (weapons[5:10], "PARTIE 2/2", []),
+            ]
+        else:
+            publication_parts = [(weapons, None, alerts)]
+
+        for part_index, (part_weapons, part_label, part_alerts) in enumerate(publication_parts, start=1):
+            item = ET.SubElement(channel, "item")
+            item_title = title if part_label is None else f"{title} — {part_label}"
+            item_description = description if part_label is None else create_compact_description(
+                f"{config['name']} • {part_label}",
+                part_weapons,
+                part_alerts,
+                page_url
+            )
+            ET.SubElement(item, "title").text = item_title
+            ET.SubElement(item, "description").text = item_description
+            ET.SubElement(item, "link").text = page_url
+            item_guid = guid if part_label is None else f"{guid}-part-{part_index}"
+            ET.SubElement(item, "guid", isPermaLink="false").text = item_guid
+            ET.SubElement(item, "pubDate").text = format_datetime(
+                datetime.now(timezone.utc)
+            )
 
         for old_item in existing_items:
             channel.append(old_item)
