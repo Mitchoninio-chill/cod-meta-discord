@@ -4,34 +4,73 @@ import os
 import hashlib
 import urllib.request
 import xml.etree.ElementTree as ET
+
 from datetime import datetime, timezone
 from email.utils import format_datetime
 
-API_URL = "https://metaradar.gg/api/v1/meta/warzone"
-DATA_FILE = "data/warzone.json"
-FEED_FILE = "feed.xml"
+
+GAMES = {
+    "warzone": {
+        "name": "Warzone",
+        "feed": "feed.xml",
+        "data": "data/warzone.json"
+    },
+    "modernwarfare4": {
+        "name": "Modern Warfare 4 Multijoueur",
+        "feed": "feed-mw4.xml",
+        "data": "data/modernwarfare4.json"
+    },
+    "blackops7": {
+        "name": "Black Ops 7 Multijoueur",
+        "feed": "feed-bo7.xml",
+        "data": "data/blackops7.json"
+    }
+}
+
+API_BASE = "https://metaradar.gg/api/v1/meta/"
 
 
-def fetch_data():
+def fetch_data(game_slug):
+    url = API_BASE + game_slug
+
     request = urllib.request.Request(
-        API_URL,
+        url,
         headers={"User-Agent": "CODMetaDiscord/1.0"}
     )
+
     with urllib.request.urlopen(request, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+        data = json.loads(response.read().decode("utf-8"))
+
+    if not isinstance(data.get("weapons"), list):
+        raise ValueError(f"Données d'armes invalides pour {game_slug}")
+
+    return data
 
 
-def load_previous():
-    if os.path.exists(DATA_FILE):
-        with open(DATA_FILE, "r", encoding="utf-8") as file:
+def load_previous(path):
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as file:
             return json.load(file)
+
     return None
 
 
-def save_data(data):
+def save_data(data, path):
     os.makedirs("data", exist_ok=True)
-    with open(DATA_FILE, "w", encoding="utf-8") as file:
+
+    with open(path, "w", encoding="utf-8") as file:
         json.dump(data, file, ensure_ascii=False, indent=2)
+
+
+def rank_value(weapon):
+    try:
+        return int(weapon.get("rank") or 999)
+    except (ValueError, TypeError):
+        return 999
+
+
+def weapon_id(weapon):
+    return weapon.get("slug") or weapon.get("name") or "unknown"
 
 
 def get_attachments(weapon):
@@ -54,72 +93,149 @@ def get_attachments(weapon):
 
 def signature(weapon):
     build = weapon.get("build") or {}
+
     return {
         "rank": weapon.get("rank"),
         "tier": weapon.get("tier"),
         "tierLetter": weapon.get("tierLetter"),
         "attachments": get_attachments(weapon),
-        "shareCode": build.get("shareCode")
+        "shareCode": build.get("shareCode"),
+        "change": weapon.get("change")
     }
 
 
-def create_description(weapons):
+def get_top_weapons(data):
+    return sorted(
+        [
+            weapon for weapon in data.get("weapons", [])
+            if rank_value(weapon) <= 10
+        ],
+        key=rank_value
+    )
+
+
+def detect_changes(current, previous):
+    if previous is None:
+        return []
+
+    old_weapons = {
+        weapon_id(weapon): weapon
+        for weapon in get_top_weapons(previous)
+    }
+
+    new_weapons = {
+        weapon_id(weapon): weapon
+        for weapon in current
+    }
+
+    alerts = []
+
+    for weapon in current:
+        key = weapon_id(weapon)
+        name = weapon.get("name", "Arme")
+
+        if key not in old_weapons:
+            alerts.append(f"🆕 {name} entre dans le Top 10")
+            continue
+
+        old = old_weapons[key]
+
+        if signature(old) == signature(weapon):
+            continue
+
+        change = weapon.get("change")
+
+        if change == "buff":
+            message = f"⬆️ BUFF détecté : {name}"
+
+        elif change == "nerf":
+            message = f"⬇️ NERF détecté : {name}"
+
+        elif change == "adjusted":
+            message = f"🔧 Arme ajustée : {name}"
+
+        elif old.get("rank") != weapon.get("rank"):
+            message = (
+                f"📊 Classement modifié : {name} "
+                f"(#{old.get('rank')} → #{weapon.get('rank')})"
+            )
+
+        else:
+            message = f"🔄 Configuration ou classement modifié : {name}"
+
+        alerts.append(message)
+
+    for key, weapon in old_weapons.items():
+        if key not in new_weapons:
+            name = weapon.get("name", "Arme")
+            alerts.append(f"❌ {name} sort du Top 10")
+
+    return alerts
+
+
+def create_description(game_name, weapons, alerts, page_url):
     lines = [
-        "<b>TOP 10 - META WARZONE</b>",
-        "Données : MetaRadar",
+        f"<b>TOP 10 - META {game_name.upper()}</b>",
+        '<a href="https://metaradar.gg/">Source : MetaRadar</a>',
         ""
     ]
 
-    for weapon in sorted(
-        weapons,
-        key=lambda w: w.get("rank", 999)
-    ):
+    if alerts:
+        lines.extend([
+            "<b>🚨 CHANGEMENTS DE META DÉTECTÉS</b>",
+            *alerts,
+            ""
+        ])
+
+    for weapon in weapons:
         rank = weapon.get("rank", "?")
         name = weapon.get("name", "Arme")
         tier = weapon.get("tier", "?")
         attachments = get_attachments(weapon)
+
         build = weapon.get("build") or {}
         code = build.get("shareCode") or "Non disponible"
-        url = weapon.get("url") or "https://metaradar.gg/"
+
+        url = weapon.get("url") or page_url
 
         lines.append(
-            f"<b>#{rank} - {name}</b> ({tier})<br/>"
+            f'<b>#{rank} - <a href="{url}">{name}</a></b> ({tier})<br/>'
             f"Accessoires : {', '.join(attachments) or 'Non disponibles'}<br/>"
             f"Code : {code}<br/>"
-            f'<a href="{url}">Voir la fiche</a><br/>'
         )
 
-    lines.append('<a href="https://metaradar.gg/">Source : MetaRadar</a>')
+    lines.append(
+        '<a href="https://metaradar.gg/">Data by MetaRadar</a>'
+    )
+
     return "<br/>".join(lines)
 
 
-def make_feed(weapons):
+def make_feed(game_name, data, previous, feed_file):
+    weapons = get_top_weapons(data)
+
+    alerts = detect_changes(weapons, previous)
+
+    game_info = data.get("game") or {}
+    page_url = game_info.get("url") or "https://metaradar.gg/"
+
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
 
-    ET.SubElement(channel, "title").text = "COD Meta - Warzone Top 10"
-    ET.SubElement(channel, "link").text = "https://metaradar.gg/"
+    ET.SubElement(channel, "title").text = f"COD Meta - {game_name}"
+    ET.SubElement(channel, "link").text = page_url
     ET.SubElement(channel, "description").text = (
-        "Top 10 des armes Warzone et leurs configurations. Data by MetaRadar."
+        f"Top 10 des armes et configurations - {game_name}. "
+        "Data by MetaRadar."
     )
-
-    top_weapons = [
-        weapon for weapon in weapons
-        if weapon.get("rank", 999) <= 10
-    ]
-
-    description = create_description(top_weapons)
 
     content = json.dumps(
         [
             {
-                "slug": weapon.get("slug"),
+                "slug": weapon_id(weapon),
                 "signature": signature(weapon)
             }
-            for weapon in sorted(
-                top_weapons,
-                key=lambda w: w.get("rank", 999)
-            )
+            for weapon in weapons
         ],
         ensure_ascii=False,
         sort_keys=True
@@ -127,54 +243,67 @@ def make_feed(weapons):
 
     guid = hashlib.sha256(content.encode("utf-8")).hexdigest()
 
+    if alerts:
+        title = f"🚨 META MODIFIÉE - {game_name}"
+    else:
+        title = f"COD - {game_name} - Top 10"
+
     item = ET.SubElement(channel, "item")
-    ET.SubElement(item, "title").text = (
-        "COD Warzone - Top 10 des armes et configurations"
+
+    ET.SubElement(item, "title").text = title
+
+    ET.SubElement(item, "description").text = create_description(
+        game_name,
+        weapons,
+        alerts,
+        page_url
     )
-    ET.SubElement(item, "description").text = description
-    ET.SubElement(item, "link").text = "https://metaradar.gg/"
-    ET.SubElement(item, "guid").text = guid
+
+    ET.SubElement(item, "link").text = page_url
+
+    ET.SubElement(
+        item,
+        "guid",
+        isPermaLink="false"
+    ).text = guid
+
     ET.SubElement(item, "pubDate").text = format_datetime(
         datetime.now(timezone.utc)
     )
 
     ET.ElementTree(rss).write(
-        FEED_FILE,
+        feed_file,
         encoding="utf-8",
         xml_declaration=True
     )
 
-    return len(top_weapons)
+    return len(weapons), alerts
 
 
 def main():
-    data = fetch_data()
-    weapons = data.get("weapons", [])
+    for game_slug, config in GAMES.items():
+        print(f"\n--- {config['name']} ---")
 
-    previous = load_previous()
-    previous_weapons = {}
+        data = fetch_data(game_slug)
+        previous = load_previous(config["data"])
 
-    if previous:
-        previous_weapons = {
-            weapon.get("slug"): signature(weapon)
-            for weapon in previous.get("weapons", [])
-        }
+        count, alerts = make_feed(
+            config["name"],
+            data,
+            previous,
+            config["feed"]
+        )
 
-    changed = False
+        save_data(data, config["data"])
 
-    for weapon in weapons:
-        slug = weapon.get("slug")
-        if slug not in previous_weapons:
-            changed = True
-        elif previous_weapons[slug] != signature(weapon):
-            changed = True
+        print(f"Armes publiées : {count}")
+        print(f"Changements détectés : {len(alerts)}")
+        print(f"Flux généré : {config['feed']}")
 
-    count = make_feed(weapons)
-    save_data(data)
+        for alert in alerts:
+            print(alert)
 
-    print(f"Armes publiées dans le Top 10 : {count}")
-    print(f"Modification détectée : {'Oui' if changed else 'Non'}")
-    print("Flux RSS Top 10 généré avec succès.")
+    print("\nTous les flux COD ont été générés.")
 
 
 if __name__ == "__main__":
