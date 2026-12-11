@@ -231,42 +231,49 @@ def create_compact_description(game_name, weapons, alerts, page_url):
     updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
 
     lines = [
-        f"<b>🎯 MÉTA {game_name.upper()} — TOP 10</b>",
+        f"<b>🎯 {game_name.upper()} — TOP 10 DE LA MÉTA</b>",
         f"🗓️ Mise à jour : {updated_at}",
-        "<b>Source :</b> MetaRadar",
+        "",
+        "━━━━━━━━━━━━━━━━━━",
         "",
     ]
 
     if alerts:
-        lines.extend(["<b>🚨 CHANGEMENTS DE LA MÉTA</b>", *alerts, ""])
-    else:
         lines.extend([
-            "<b>ℹ️ Aucun changement détecté depuis la dernière vérification.</b>",
+            "<b>🚨 CHANGEMENTS DE LA MÉTA</b>",
+            *alerts,
+            "",
+            "━━━━━━━━━━━━━━━━━━",
             "",
         ])
 
-    lines.append("<b>🏆 TOP 10 DES ARMES</b>")
+    lines.append("<b>🏆 CLASSEMENT DES ARMES</b>")
+    lines.append("")
 
     if not weapons:
         lines.append("Aucune arme classée dans le Top 10 n'a été fournie par la source.")
 
+    medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+
     for weapon in weapons:
-        rank = weapon.get("rank", "?")
+        rank = rank_value(weapon)
         name = weapon.get("name", "Arme")
         tier = weapon.get("tier") or weapon.get("tierLetter") or "Non précisé"
         attachments = get_attachments(weapon)
         build = weapon.get("build") or {}
         code = build.get("shareCode") or "Non disponible"
-        url = weapon.get("url") or page_url
+        prefix = medals.get(rank, f"#{rank}.")
 
         lines.extend([
-            f'<b>#{rank} — <a href="{url}">{name}</a> ({tier})</b>',
-            f"<b>Accessoires :</b> {', '.join(attachments) or 'Non disponibles'}",
-            f"<b>Code :</b> {code}",
+            f"<b>{prefix} {name} — {tier}</b>",
+            f"• Accessoires : {', '.join(attachments) or 'Non disponibles'}",
+            f"• Code : <code>{code}</code>",
             "",
         ])
 
     lines.extend([
+        "━━━━━━━━━━━━━━━━━━",
+        "",
         f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>',
     ])
 
@@ -317,7 +324,7 @@ def make_feed(game_slug, config, data, previous):
     if game_slug in ("warzone", "modernwarfare4"):
         title = (
             f"🚨 {config['name']} — MÉTA MODIFIÉE"
-            if alerts else f"🎯 {config['name']} — MÉTA & TOP 10"
+            if alerts else f"🎯 {config['name']} — TOP 10 DE LA MÉTA"
         )
         description = create_compact_description(
             config["name"], weapons, alerts, page_url
