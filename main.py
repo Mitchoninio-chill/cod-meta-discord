@@ -231,7 +231,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
     updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
 
     lines = [
-        f"<b>🎯 {game_name.upper()} — TOP 10 DE LA MÉTA</b>",
+        f"<b>🎯 {game_name.upper()} — TOP 10 DES ARMES MÉTA</b>",
         f"🗓️ Mise à jour : {updated_at}",
         "",
         "━━━━━━━━━━━━━━━━━━",
@@ -247,31 +247,33 @@ def create_compact_description(game_name, weapons, alerts, page_url):
             "",
         ])
 
-    lines.append("<b>🏆 CLASSEMENT DES ARMES</b>")
-    lines.append("")
-
     if not weapons:
         lines.append("Aucune arme classée dans le Top 10 n'a été fournie par la source.")
 
     medals = {1: "🥇", 2: "🥈", 3: "🥉"}
 
-    for weapon in weapons:
+    for index, weapon in enumerate(weapons):
         rank = rank_value(weapon)
         name = weapon.get("name", "Arme")
         tier = weapon.get("tier") or weapon.get("tierLetter") or "Non précisé"
         attachments = get_attachments(weapon)
         build = weapon.get("build") or {}
         code = build.get("shareCode") or "Non disponible"
-        prefix = medals.get(rank, f"#{rank}.")
+        prefix = medals.get(rank, f"#{rank}")
+
+        if index > 0:
+            lines.extend(["", "━━━━━━━━━━━━━━━━━━", ""])
 
         lines.extend([
-            f"<b>{prefix} {name} — {tier}</b>",
-            f"• Accessoires : {', '.join(attachments) or 'Non disponibles'}",
-            f"• Code : <code>{code}</code>",
-            "",
+            f"<b>{prefix} — {name}</b>",
+            f"<b>🏷️ Catégorie :</b> {tier}",
+            f"<b>🔧 Accessoires :</b>",
+            ", ".join(attachments) or "Non disponibles",
+            f"<b>🎮 Code :</b> <code>{code}</code>",
         ])
 
     lines.extend([
+        "",
         "━━━━━━━━━━━━━━━━━━",
         "",
         f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>',
@@ -318,7 +320,7 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_version = "mee6-mw4-format-v5" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
+    guid_version = "mee6-mw4-format-v6" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
     guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
