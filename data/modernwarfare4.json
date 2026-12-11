@@ -12,7 +12,7 @@
     "url": "https://metaradar.gg/modernwarfare4/meta"
   },
   "season": "Season 1 Reloaded",
-  "updatedAt": "2026-12-10T21:54:08.517+00:00",
+  "updatedAt": "2026-12-11T22:55:38.886+00:00",
   "latestPatch": {
     "title": "Call of Duty: Warzone Season 1 Patch Notes",
     "date": "2026-12-02",
@@ -42,54 +42,50 @@
     {
       "code": "SG",
       "label": "Shotguns"
-    },
-    {
-      "code": "Pistols",
-      "label": "Pistols"
     }
   ],
   "weapons": [
     {
       "rank": 1,
-      "slug": "jak-12",
-      "name": "JAK 12",
-      "class": "SG",
+      "slug": "kg-7-vulcan",
+      "name": "KG-7 Vulcan",
+      "class": "SR",
       "tier": "Meta",
       "tierLetter": "S",
-      "role": "#1 Close range",
+      "role": "#1 Sniper",
       "change": null,
-      "url": "https://metaradar.gg/modernwarfare4/weapons/jak-12",
+      "url": "https://metaradar.gg/modernwarfare4/weapons/kg-7-vulcan",
       "icons": [
-        "https://metaradar.gg/icons/mw4--jak-12.webp",
-        "https://metaradar.gg/images/weapons/jak-12.webp",
-        "https://metaradar.gg/icons/jak-12.webp"
+        "https://metaradar.gg/icons/mw4--kg-7-vulcan.webp",
+        "https://metaradar.gg/images/weapons/kg-7-vulcan.webp",
+        "https://metaradar.gg/icons/kg-7-vulcan.webp"
       ],
       "build": {
-        "label": "Close range",
+        "label": "Sniper",
         "attachments": [
           {
+            "slot": "Optic",
+            "name": "Schlager 7X"
+          },
+          {
             "slot": "Muzzle",
-            "name": "EXP Firelite 12"
+            "name": "Ivanov QR600"
           },
           {
             "slot": "Barrel",
-            "name": "XRK Rev-1200"
+            "name": "TT Baem 12\""
           },
           {
-            "slot": "Underbarrel",
-            "name": "Mire-50 Tac Grip"
+            "slot": "Stock",
+            "name": "Bruen KG-7 Mk. IV"
           },
           {
-            "slot": "Magazine",
-            "name": "30 Round Drum"
-          },
-          {
-            "slot": "Laser",
-            "name": "QFL-S4.5"
+            "slot": "Comb",
+            "name": "TT Type 40 Comb"
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:08.35+00:00"
+        "updatedAt": "2026-12-11T22:56:34.664+00:00"
       }
     },
     {
@@ -99,7 +95,7 @@
       "class": "SMG",
       "tier": "Meta",
       "tierLetter": "S",
-      "role": "#2 Close range",
+      "role": "#1 Close range",
       "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/vel-46",
       "icons": [
@@ -132,11 +128,54 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:06.298+00:00"
+        "updatedAt": "2026-12-11T22:56:50.355+00:00"
       }
     },
     {
       "rank": 3,
+      "slug": "jak-12",
+      "name": "JAK 12",
+      "class": "SG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/modernwarfare4/weapons/jak-12",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--jak-12.webp",
+        "https://metaradar.gg/images/weapons/jak-12.webp",
+        "https://metaradar.gg/icons/jak-12.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "EXP Firelite 12"
+          },
+          {
+            "slot": "Barrel",
+            "name": "XRK Rev-1200"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Mire-50 Tac Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Drum"
+          },
+          {
+            "slot": "Laser",
+            "name": "QFL-S4.5"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:56:56.849+00:00"
+      }
+    },
+    {
+      "rank": 4,
       "slug": "m4",
       "name": "M4",
       "class": "AR",
@@ -179,7 +218,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "slug": "iso-nightshade",
       "name": "ISO Nightshade",
       "class": "SMG",
@@ -218,11 +257,11 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:20.225+00:00"
+        "updatedAt": "2026-12-11T22:57:05.992+00:00"
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "slug": "mosin-nagant",
       "name": "Mosin-Nagant",
       "class": "MR",
@@ -261,11 +300,11 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:19.135+00:00"
+        "updatedAt": "2026-12-11T22:57:04.678+00:00"
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "slug": "cronen-osprey",
       "name": "Cronen Osprey",
       "class": "AR",
@@ -291,24 +330,24 @@
             "name": "FSS Tac90 Grip"
           },
           {
-            "slot": "Magazine",
-            "name": "60 Round Mag"
-          },
-          {
             "slot": "Rear Grip",
             "name": "Cronen 56"
           },
           {
             "slot": "Laser",
-            "name": "SZ Gen.6 PEQ"
+            "name": "SA LAZ-500"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "5.56 NATO Overpressured"
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:23.564+00:00"
+        "updatedAt": "2026-12-11T22:57:11.421+00:00"
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "slug": "axion",
       "name": "Axion",
       "class": "AR",
@@ -351,7 +390,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "slug": "hyeon-burst",
       "name": "Hyeon Burst",
       "class": "AR",
@@ -390,50 +429,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:54:20.161+00:00"
-      }
-    },
-    {
-      "rank": 9,
-      "slug": "kg-7-vulcan",
-      "name": "KG-7 Vulcan",
-      "class": "SR",
-      "tier": "Meta",
-      "tierLetter": "S",
-      "role": "#1 Sniper",
-      "change": null,
-      "url": "https://metaradar.gg/modernwarfare4/weapons/kg-7-vulcan",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--kg-7-vulcan.webp",
-        "https://metaradar.gg/images/weapons/kg-7-vulcan.webp",
-        "https://metaradar.gg/icons/kg-7-vulcan.webp"
-      ],
-      "build": {
-        "label": "Sniper",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "Schlager 7X"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "Ivanov QR600"
-          },
-          {
-            "slot": "Barrel",
-            "name": "TT Baem 12\""
-          },
-          {
-            "slot": "Stock",
-            "name": "Bruen KG-7 Mk. IV"
-          },
-          {
-            "slot": "Comb",
-            "name": "TT Type 40 Comb"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:54:54.684+00:00"
+        "updatedAt": "2026-12-11T22:55:52.426+00:00"
       }
     },
     {
@@ -481,6 +477,49 @@
     },
     {
       "rank": 11,
+      "slug": "signal-50",
+      "name": "Signal 50",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#2 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/modernwarfare4/weapons/signal-50",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--signal-50.webp",
+        "https://metaradar.gg/images/weapons/signal-50.webp",
+        "https://metaradar.gg/icons/signal-50.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Schlager 7X"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS DES-TAC70"
+          },
+          {
+            "slot": "Barrel",
+            "name": "S50-SB Gen.2 22\""
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "GL Zero Drop 6"
+          },
+          {
+            "slot": "Stock",
+            "name": "EXP T50-S Heavy"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:56:54.252+00:00"
+      }
+    },
+    {
+      "rank": 12,
       "slug": "type-73",
       "name": "Type 73",
       "class": "LMG",
@@ -519,11 +558,11 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:54:41.134+00:00"
+        "updatedAt": "2026-12-11T22:56:17.895+00:00"
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "patriot-xmr",
       "name": "Patriot XMR",
       "class": "AR",
@@ -566,7 +605,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "oris-8-6",
       "name": "Oris 8.6",
       "class": "MR",
@@ -605,50 +644,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:54:35.257+00:00"
-      }
-    },
-    {
-      "rank": 14,
-      "slug": "krait-p68",
-      "name": "Krait P68",
-      "class": "Pistols",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#4 Close range",
-      "change": null,
-      "url": "https://metaradar.gg/modernwarfare4/weapons/krait-p68",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--krait-p68.webp",
-        "https://metaradar.gg/images/weapons/krait-p68.webp",
-        "https://metaradar.gg/icons/krait-p68.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Muzzle",
-            "name": "Expedite Drill L4"
-          },
-          {
-            "slot": "Barrel",
-            "name": "SA Omni 5.5\""
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "Magtac .45"
-          },
-          {
-            "slot": "Ammunition",
-            "name": ".45 Auto Frangible"
-          },
-          {
-            "slot": "Trigger Action",
-            "name": "P68 Tapper 9"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:21.42+00:00"
+        "updatedAt": "2026-12-11T22:56:10.149+00:00"
       }
     },
     {
@@ -658,7 +654,7 @@
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#5 Close range",
+      "role": "#4 Close range",
       "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/wz-55-striga",
       "icons": [
@@ -691,7 +687,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:41.285+00:00"
+        "updatedAt": "2026-12-11T22:57:34.029+00:00"
       }
     },
     {
@@ -739,141 +735,12 @@
     },
     {
       "rank": 17,
-      "slug": "x-58-nyx",
-      "name": "X-58 NYX",
-      "class": "SMG",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#6 Close range",
-      "change": "buff",
-      "url": "https://metaradar.gg/modernwarfare4/weapons/x-58-nyx",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--x-58-nyx.webp",
-        "https://metaradar.gg/images/weapons/x-58-nyx.webp",
-        "https://metaradar.gg/icons/x-58-nyx.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Underbarrel",
-            "name": "FSS TAC90 Grip"
-          },
-          {
-            "slot": "Magazine",
-            "name": "60 Round Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "Mugi-X Wrap"
-          },
-          {
-            "slot": "Stock",
-            "name": "No Stock"
-          },
-          {
-            "slot": "Laser",
-            "name": "Schlager VISIV-5"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:46.713+00:00"
-      }
-    },
-    {
-      "rank": 18,
-      "slug": "mar-9",
-      "name": "Mar-9",
-      "class": "MR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#11 Long range",
-      "change": "buff",
-      "url": "https://metaradar.gg/modernwarfare4/weapons/mar-9",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--mar-9.webp",
-        "https://metaradar.gg/images/weapons/mar-9.webp",
-        "https://metaradar.gg/icons/mar-9.webp"
-      ],
-      "build": {
-        "label": "Long range · Aggressive",
-        "attachments": [
-          {
-            "slot": "Muzzle",
-            "name": "Meiko 30Cal-SP"
-          },
-          {
-            "slot": "Barrel",
-            "name": "Bruen Ironhide 76"
-          },
-          {
-            "slot": "Magazine",
-            "name": "30 Round Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "Schlager PLM-S9"
-          },
-          {
-            "slot": "Laser",
-            "name": "SZ Gen.6 PEQ"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:35.686+00:00"
-      }
-    },
-    {
-      "rank": 19,
-      "slug": "ppsh-41",
-      "name": "PPSH-41",
-      "class": "SMG",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#7 Close range",
-      "change": null,
-      "url": "https://metaradar.gg/modernwarfare4/weapons/ppsh-41",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--ppsh-41.webp",
-        "https://metaradar.gg/images/weapons/ppsh-41.webp",
-        "https://metaradar.gg/icons/ppsh-41.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Barrel",
-            "name": "Hanbit Chimmuk-INTR"
-          },
-          {
-            "slot": "Underbarrel",
-            "name": "FSS TAC90 Grip"
-          },
-          {
-            "slot": "Stock",
-            "name": "Hanbit Janggun-H9"
-          },
-          {
-            "slot": "Laser",
-            "name": "Schlager VISIV-5"
-          },
-          {
-            "slot": "Ammunition",
-            "name": "7.62 Tokarev Overpressured"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:56.492+00:00"
-      }
-    },
-    {
-      "rank": 20,
       "slug": "csg-35",
       "name": "CSG-35",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#8 Close range",
+      "role": "#5 Close range",
       "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/csg-35",
       "icons": [
@@ -906,11 +773,183 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:57.562+00:00"
+        "updatedAt": "2026-12-11T22:57:54.978+00:00"
+      }
+    },
+    {
+      "rank": 18,
+      "slug": "ppsh-41",
+      "name": "PPSH-41",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#6 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/modernwarfare4/weapons/ppsh-41",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--ppsh-41.webp",
+        "https://metaradar.gg/images/weapons/ppsh-41.webp",
+        "https://metaradar.gg/icons/ppsh-41.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Barrel",
+            "name": "Hanbit Chimmuk-INTR"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "FSS TAC90 Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Hanbit Janggun-H9"
+          },
+          {
+            "slot": "Laser",
+            "name": "Schlager VISIV-5"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "7.62 Tokarev Overpressured"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:57:53.704+00:00"
+      }
+    },
+    {
+      "rank": 19,
+      "slug": "rezi-12",
+      "name": "Rezi 12",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#7 Close range",
+      "change": "buff",
+      "url": "https://metaradar.gg/modernwarfare4/weapons/rezi-12",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--rezi-12.webp",
+        "https://metaradar.gg/images/weapons/rezi-12.webp",
+        "https://metaradar.gg/icons/rezi-12.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "FTAC LTS-707"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Haebang 635R-7"
+          },
+          {
+            "slot": "Stock",
+            "name": "No Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "Schlager Visiv-5"
+          },
+          {
+            "slot": "Guard",
+            "name": "Demo Service-12G"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:57:48.522+00:00"
+      }
+    },
+    {
+      "rank": 20,
+      "slug": "oden",
+      "name": "Oden",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#11 Long range",
+      "change": "buff",
+      "url": "https://metaradar.gg/modernwarfare4/weapons/oden",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--oden.webp",
+        "https://metaradar.gg/images/weapons/oden.webp",
+        "https://metaradar.gg/icons/oden.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ SRE-7"
+          },
+          {
+            "slot": "Stock",
+            "name": "VLK NVS-32 Pad"
+          },
+          {
+            "slot": "Laser",
+            "name": "XRK Clutch-LS"
+          },
+          {
+            "slot": "Apex",
+            "name": "Oden Sentinel"
+          },
+          {
+            "slot": "Comb",
+            "name": "KV-R98 Comb"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-11-24T17:01:59.741+00:00"
       }
     },
     {
       "rank": 21,
+      "slug": "x-58-nyx",
+      "name": "X-58 NYX",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#8 Close range",
+      "change": "buff",
+      "url": "https://metaradar.gg/modernwarfare4/weapons/x-58-nyx",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--x-58-nyx.webp",
+        "https://metaradar.gg/images/weapons/x-58-nyx.webp",
+        "https://metaradar.gg/icons/x-58-nyx.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Underbarrel",
+            "name": "FSS TAC90 Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "60 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Mugi-X Wrap"
+          },
+          {
+            "slot": "Stock",
+            "name": "No Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "Schlager VISIV-5"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:57:57.611+00:00"
+      }
+    },
+    {
+      "rank": 22,
       "slug": "finn-lmg",
       "name": "Finn LMG",
       "class": "LMG",
@@ -953,99 +992,13 @@
       }
     },
     {
-      "rank": 22,
-      "slug": "oden",
-      "name": "Oden",
-      "class": "AR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#13 Long range",
-      "change": "buff",
-      "url": "https://metaradar.gg/modernwarfare4/weapons/oden",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--oden.webp",
-        "https://metaradar.gg/images/weapons/oden.webp",
-        "https://metaradar.gg/icons/oden.webp"
-      ],
-      "build": {
-        "label": "Long range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "SZ SRE-7"
-          },
-          {
-            "slot": "Stock",
-            "name": "VLK NVS-32 Pad"
-          },
-          {
-            "slot": "Laser",
-            "name": "XRK Clutch-LS"
-          },
-          {
-            "slot": "Apex",
-            "name": "Oden Sentinel"
-          },
-          {
-            "slot": "Comb",
-            "name": "KV-R98 Comb"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-11-24T17:01:59.741+00:00"
-      }
-    },
-    {
       "rank": 23,
-      "slug": "rezi-12",
-      "name": "Rezi 12",
-      "class": "SG",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#9 Close range",
-      "change": "buff",
-      "url": "https://metaradar.gg/modernwarfare4/weapons/rezi-12",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--rezi-12.webp",
-        "https://metaradar.gg/images/weapons/rezi-12.webp",
-        "https://metaradar.gg/icons/rezi-12.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Muzzle",
-            "name": "FTAC LTS-707"
-          },
-          {
-            "slot": "Barrel",
-            "name": "Haebang 635R-7"
-          },
-          {
-            "slot": "Stock",
-            "name": "No Stock"
-          },
-          {
-            "slot": "Laser",
-            "name": "Schlager Visiv-5"
-          },
-          {
-            "slot": "Guard",
-            "name": "Demo Service-12G"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:59.635+00:00"
-      }
-    },
-    {
-      "rank": 24,
       "slug": "cronen-squall",
       "name": "Cronen Squall",
       "class": "AR",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#14 Long range",
+      "role": "#13 Long range",
       "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/cronen-squall",
       "icons": [
@@ -1082,13 +1035,13 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 24,
       "slug": "astaroth-57",
       "name": "Astaroth .57",
       "class": "SR",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#2 Sniper",
+      "role": "#3 Sniper",
       "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/astaroth-57",
       "icons": [
@@ -1121,60 +1074,60 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:56:00.698+00:00"
+        "updatedAt": "2026-12-11T22:57:58.874+00:00"
+      }
+    },
+    {
+      "rank": 25,
+      "slug": "mar-9",
+      "name": "Mar-9",
+      "class": "MR",
+      "tier": "Good",
+      "tierLetter": "B",
+      "role": "#14 Long range",
+      "change": "buff",
+      "url": "https://metaradar.gg/modernwarfare4/weapons/mar-9",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--mar-9.webp",
+        "https://metaradar.gg/images/weapons/mar-9.webp",
+        "https://metaradar.gg/icons/mar-9.webp"
+      ],
+      "build": {
+        "label": "Long range · Aggressive",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Meiko 30Cal-SP"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Bruen Ironhide 76"
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Schlager PLM-S9"
+          },
+          {
+            "slot": "Laser",
+            "name": "SZ Gen.6 PEQ"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:57:27.61+00:00"
       }
     },
     {
       "rank": 26,
-      "slug": "signal-50",
-      "name": "Signal 50",
-      "class": "SR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#3 Sniper",
-      "change": null,
-      "url": "https://metaradar.gg/modernwarfare4/weapons/signal-50",
-      "icons": [
-        "https://metaradar.gg/icons/mw4--signal-50.webp",
-        "https://metaradar.gg/images/weapons/signal-50.webp",
-        "https://metaradar.gg/icons/signal-50.webp"
-      ],
-      "build": {
-        "label": "Sniper",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "Schlager 7X"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "FSS DES-TAC70"
-          },
-          {
-            "slot": "Barrel",
-            "name": "S50-SB Gen.2 22\""
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "GL Zero Drop 6"
-          },
-          {
-            "slot": "Stock",
-            "name": "EXP T50-S Heavy"
-          }
-        ],
-        "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:11.55+00:00"
-      }
-    },
-    {
-      "rank": 27,
       "slug": "warlord",
       "name": "Warlord",
       "class": "SG",
       "tier": "Good",
       "tierLetter": "B",
-      "role": "#10 Close range",
+      "role": "#9 Close range",
       "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/warlord",
       "icons": [
@@ -1207,7 +1160,50 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-10T21:55:53.254+00:00"
+        "updatedAt": "2026-12-11T22:57:45.928+00:00"
+      }
+    },
+    {
+      "rank": 27,
+      "slug": "apoc-338",
+      "name": "APOC-338",
+      "class": "LMG",
+      "tier": "Good",
+      "tierLetter": "B",
+      "role": "#15 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/modernwarfare4/weapons/apoc-338",
+      "icons": [
+        "https://metaradar.gg/icons/mw4--apoc-338.webp",
+        "https://metaradar.gg/images/weapons/apoc-338.webp",
+        "https://metaradar.gg/icons/apoc-338.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "ZLR Type C"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "TV Multical-77"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Bruen Renegade Grip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "EXP Dyna-3 Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "SZ Gen.6 PEQ"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-11T22:58:00.134+00:00"
       }
     }
   ]
