@@ -1,0 +1,1313 @@
+{
+  "attribution": {
+    "text": "Data by MetaRadar",
+    "url": "https://metaradar.gg/",
+    "html": "<a href=\"https://metaradar.gg/\">Data by MetaRadar</a>",
+    "terms": "https://metaradar.gg/developers"
+  },
+  "game": {
+    "slug": "warzone",
+    "name": "Warzone",
+    "shortName": "Warzone",
+    "url": "https://metaradar.gg/"
+  },
+  "season": "Season 1",
+  "updatedAt": "2026-12-10T21:51:48.238+00:00",
+  "latestPatch": {
+    "title": "Call of Duty: Warzone Season 1 Patch Notes",
+    "date": "2026-12-02",
+    "url": "https://metaradar.gg/warzone/patches/58"
+  },
+  "classes": [
+    {
+      "code": "AR",
+      "label": "Assault Rifles"
+    },
+    {
+      "code": "SMG",
+      "label": "SMGs"
+    },
+    {
+      "code": "SR",
+      "label": "Sniper Rifles"
+    },
+    {
+      "code": "LMG",
+      "label": "LMGs"
+    },
+    {
+      "code": "MR",
+      "label": "Marksman Rifles"
+    },
+    {
+      "code": "BR",
+      "label": "Battle Rifles"
+    },
+    {
+      "code": "SG",
+      "label": "Shotguns"
+    },
+    {
+      "code": "Pistols",
+      "label": "Pistols"
+    }
+  ],
+  "weapons": [
+    {
+      "rank": 1,
+      "slug": "csg-35",
+      "name": "CSG-35",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/csg-35",
+      "icons": [
+        "https://metaradar.gg/images/weapons/csg-35.webp",
+        "https://metaradar.gg/icons/csg-35.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "NIL-Rise 90 Comp"
+          },
+          {
+            "slot": "Magazine",
+            "name": "40 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Matuzek Fire-Pro"
+          },
+          {
+            "slot": "Stock",
+            "name": "XRK Slight Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "SZ Gen.6 PEQ"
+          }
+        ],
+        "shareCode": "S01-3MBW3-4W911",
+        "updatedAt": "2026-12-10T21:52:21.305+00:00"
+      }
+    },
+    {
+      "rank": 2,
+      "slug": "axion",
+      "name": "Axion",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/axion",
+      "icons": [
+        "https://metaradar.gg/images/weapons/axion.webp",
+        "https://metaradar.gg/icons/axion.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Locus PX3 Canted"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "SA DMN-L 30\""
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "FSS Fireline Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "100 Round Drum"
+          }
+        ],
+        "shareCode": "A04-2TKF8-253WD-11",
+        "updatedAt": "2026-12-10T21:52:21.342+00:00"
+      }
+    },
+    {
+      "rank": 3,
+      "slug": "ppsh-41",
+      "name": "PPSh-41",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/ppsh-41",
+      "icons": [
+        "https://metaradar.gg/images/weapons/ppsh-41.webp",
+        "https://metaradar.gg/icons/ppsh-41.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "FTAC Silent Recon"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Hanbit RDR-Tiger 50"
+          },
+          {
+            "slot": "Magazine",
+            "name": "53 Round Mag"
+          },
+          {
+            "slot": "Stock",
+            "name": "MT-L5 Jinhwa"
+          },
+          {
+            "slot": "Laser",
+            "name": "Schlager VISIV-5"
+          }
+        ],
+        "shareCode": "S05-3LZ4W-1YY11",
+        "updatedAt": "2026-12-10T21:52:21.543+00:00"
+      }
+    },
+    {
+      "rank": 4,
+      "slug": "kg-7-vulcan",
+      "name": "KG-7 Vulcan",
+      "class": "SR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/kg-7-vulcan",
+      "icons": [
+        "https://metaradar.gg/images/weapons/kg-7-vulcan.webp",
+        "https://metaradar.gg/icons/kg-7-vulcan.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Gauge-12 Mono"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Haebang RMT762 29\""
+          },
+          {
+            "slot": "Stock",
+            "name": "TT G76-RP Stock"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "7.62x54mmR High Velocity"
+          },
+          {
+            "slot": "Bolt",
+            "name": "KT76 Light Bolt"
+          }
+        ],
+        "shareCode": "R04-3K9Y5-JTFYN-8S51",
+        "updatedAt": "2026-12-10T21:52:21.311+00:00"
+      }
+    },
+    {
+      "rank": 5,
+      "slug": "mosin-nagant",
+      "name": "Mosin-Nagant",
+      "class": "MR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/mosin-nagant",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mosin-nagant.webp",
+        "https://metaradar.gg/icons/mosin-nagant.webp"
+      ],
+      "build": {
+        "label": "Long range · Aggressive",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Schlager 7X"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FTAC Silent Recon"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Mosin K025 Barrel"
+          },
+          {
+            "slot": "Laser",
+            "name": "XRK Clutch-LS"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "7.62x54mmR High Velocity"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-10T21:51:47.912+00:00"
+      }
+    },
+    {
+      "rank": 6,
+      "slug": "vel-46",
+      "name": "VEL 46",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#3 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/vel-46",
+      "icons": [
+        "https://metaradar.gg/images/weapons/vel-46.webp",
+        "https://metaradar.gg/icons/vel-46.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "TA TacPro-56"
+          },
+          {
+            "slot": "Barrel",
+            "name": "RV-B V2 Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "FSS Fireline Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "EXP U-Turn Stock"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "4.6x30mm High Velocity"
+          }
+        ],
+        "shareCode": "S03-3K9Y5-L7T46-8711",
+        "updatedAt": "2026-12-10T21:52:22.365+00:00"
+      }
+    },
+    {
+      "rank": 7,
+      "slug": "wz-55-striga",
+      "name": "WZ.55 Striga",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#4 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/wz-55-striga",
+      "icons": [
+        "https://metaradar.gg/images/weapons/wz-55-striga.webp",
+        "https://metaradar.gg/icons/wz-55-striga.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "ZLR Type C"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FTAC Silent Recon"
+          },
+          {
+            "slot": "Barrel",
+            "name": "GW Sender 500"
+          },
+          {
+            "slot": "Magazine",
+            "name": "50 Round Drum Mag"
+          },
+          {
+            "slot": "Stock",
+            "name": "Wire Stock"
+          }
+        ],
+        "shareCode": "S04-AUXZ6-DU1Q1",
+        "updatedAt": "2026-12-10T21:52:23.421+00:00"
+      }
+    },
+    {
+      "rank": 8,
+      "slug": "han-86",
+      "name": "HAN 86",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#3 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/han-86",
+      "icons": [
+        "https://metaradar.gg/images/weapons/han-86.webp",
+        "https://metaradar.gg/icons/han-86.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Hanbit Lightning-7 465mm"
+          },
+          {
+            "slot": "Magazine",
+            "name": "45 Round Mag"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "5.56 NATO High Velocity"
+          }
+        ],
+        "shareCode": "A03-3KB4J-BPH2Q-FL11",
+        "updatedAt": "2026-12-10T21:52:22.543+00:00"
+      }
+    },
+    {
+      "rank": 9,
+      "slug": "m4",
+      "name": "M4",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#4 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/m4",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m4.webp",
+        "https://metaradar.gg/icons/m4.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "16\" Highmark Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "45 Round Mag"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "5.56 NATO High Velocity"
+          }
+        ],
+        "shareCode": "A05-3KB4J-BPH2Q-EW11",
+        "updatedAt": "2026-12-10T21:52:23.647+00:00"
+      }
+    },
+    {
+      "rank": 10,
+      "slug": "jak-12",
+      "name": "JAK 12",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#5 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/jak-12",
+      "icons": [
+        "https://metaradar.gg/images/weapons/jak-12.webp",
+        "https://metaradar.gg/icons/jak-12.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "FTAC LTS-707"
+          },
+          {
+            "slot": "Barrel",
+            "name": "XRK Rev-1200"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Mire-50 Tac Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Drum"
+          },
+          {
+            "slot": "Laser",
+            "name": "QFL-S4.5"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-10T21:51:51.414784+00:00"
+      }
+    },
+    {
+      "rank": 11,
+      "slug": "cronen-osprey",
+      "name": "Cronen Osprey",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#5 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/cronen-osprey",
+      "icons": [
+        "https://metaradar.gg/images/weapons/cronen-osprey.webp",
+        "https://metaradar.gg/icons/cronen-osprey.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Locus PX3 Canted"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "IO-556 Tac 18\""
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "FSS Fireline Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "60 Round Mag"
+          }
+        ],
+        "shareCode": "A02-2TKF8-24ZCN-11",
+        "updatedAt": "2026-12-10T21:52:23.461+00:00"
+      }
+    },
+    {
+      "rank": 12,
+      "slug": "iso-nightshade",
+      "name": "ISO Nightshade",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#6 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/iso-nightshade",
+      "icons": [
+        "https://metaradar.gg/images/weapons/iso-nightshade.webp",
+        "https://metaradar.gg/icons/iso-nightshade.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Barrel",
+            "name": "ZLR Mag-Z 9\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "40 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Demo STP-1"
+          },
+          {
+            "slot": "Stock",
+            "name": "EXP G2-44 Stock"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "9mm Parabellum High Velocity"
+          }
+        ],
+        "shareCode": "S06-3K9Y5-K39PZ-B911",
+        "updatedAt": "2026-12-10T21:52:24.606+00:00"
+      }
+    },
+    {
+      "rank": 13,
+      "slug": "x-58-nyx",
+      "name": "X-58 Nyx",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#7 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/x-58-nyx",
+      "icons": [
+        "https://metaradar.gg/images/weapons/x-58-nyx.webp",
+        "https://metaradar.gg/icons/x-58-nyx.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Barrel",
+            "name": "Doksa 4F 305mm"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "MIRE-50 Tac Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "60 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Bok-980"
+          },
+          {
+            "slot": "Stock",
+            "name": "Mugi Hul-73.M Stock"
+          }
+        ],
+        "shareCode": "S08-5CPV8-3911",
+        "updatedAt": "2026-12-10T21:52:25.707+00:00"
+      }
+    },
+    {
+      "rank": 14,
+      "slug": "astaroth-57",
+      "name": "Astaroth .57",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#2 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/astaroth-57",
+      "icons": [
+        "https://metaradar.gg/images/weapons/astaroth-57.webp",
+        "https://metaradar.gg/icons/astaroth-57.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Usenko 900 BL-X"
+          },
+          {
+            "slot": "Barrel",
+            "name": "FTAC Harbinger 45\""
+          },
+          {
+            "slot": "Stock",
+            "name": "Usenko V8-LKR"
+          },
+          {
+            "slot": "Laser",
+            "name": "Schlager VISIV-5"
+          },
+          {
+            "slot": "Ammunition",
+            "name": ".57 Cal High Velocity"
+          }
+        ],
+        "shareCode": "R03-32TJZ-GLWAN-RF11",
+        "updatedAt": "2026-12-10T21:52:26.717+00:00"
+      }
+    },
+    {
+      "rank": 15,
+      "slug": "cronen-squall",
+      "name": "Cronen Squall",
+      "class": "BR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#6 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/cronen-squall",
+      "icons": [
+        "https://metaradar.gg/images/weapons/cronen-squall.webp",
+        "https://metaradar.gg/icons/cronen-squall.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "EXP Undertow Gen. 2"
+          },
+          {
+            "slot": "Barrel",
+            "name": "FJX Sypher 27\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Mag"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "6.8 Wrath High Velocity"
+          }
+        ],
+        "shareCode": "B03-3KB4J-BPH2Q-EW11",
+        "updatedAt": "2026-12-10T21:52:25.883+00:00"
+      }
+    },
+    {
+      "rank": 16,
+      "slug": "kastov-762",
+      "name": "Kastov 762",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#7 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/kastov-762",
+      "icons": [
+        "https://metaradar.gg/images/weapons/kastov-762.webp",
+        "https://metaradar.gg/icons/kastov-762.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Gauge-12 Mono"
+          },
+          {
+            "slot": "Barrel",
+            "name": "BCS-K 589mm Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "45 Round Mag 7.62"
+          },
+          {
+            "slot": "Stock",
+            "name": "Hanbit Blitz V.9"
+          }
+        ],
+        "shareCode": "A01-23Y1W-CE5UH-11",
+        "updatedAt": "2026-12-10T21:52:23.443+00:00"
+      }
+    },
+    {
+      "rank": 17,
+      "slug": "50-gs",
+      "name": ".50 GS",
+      "class": "Pistols",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#8 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/50-gs",
+      "icons": [
+        "https://metaradar.gg/images/weapons/50-gs.webp",
+        "https://metaradar.gg/icons/50-gs.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "KV Corsac Holo"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Bruen Retort .50"
+          },
+          {
+            "slot": "Magazine",
+            "name": "25 Round Drum Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "TT Iron Guard Kit"
+          },
+          {
+            "slot": "Laser",
+            "name": "Corvus Aves-3"
+          }
+        ],
+        "shareCode": "P02-VMGBY-353W1",
+        "updatedAt": "2026-12-10T21:52:24.822+00:00"
+      }
+    },
+    {
+      "rank": 18,
+      "slug": "finn-lmg",
+      "name": "Finn LMG",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#8 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/finn-lmg",
+      "icons": [
+        "https://metaradar.gg/images/weapons/finn-lmg.webp",
+        "https://metaradar.gg/icons/finn-lmg.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Helios Holo"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "TA Sustain-99 20\""
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Schlager KM60-G"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "5.56 NATO High Velocity"
+          }
+        ],
+        "shareCode": "L03-3KAR8-MWQ56-JH11",
+        "updatedAt": "2026-12-10T21:52:25.866+00:00"
+      }
+    },
+    {
+      "rank": 19,
+      "slug": "patriot-xmr",
+      "name": "Patriot XMR",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#9 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/patriot-xmr",
+      "icons": [
+        "https://metaradar.gg/images/weapons/patriot-xmr.webp",
+        "https://metaradar.gg/icons/patriot-xmr.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "EXP Undertow Gen. 2"
+          },
+          {
+            "slot": "Barrel",
+            "name": "SO 898F 19\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "50 Round Drum Mag"
+          },
+          {
+            "slot": "Stock",
+            "name": "Hanbit B56T-L9"
+          }
+        ],
+        "shareCode": "B04-26ERW-3NI1L-11",
+        "updatedAt": "2026-12-10T21:52:22.569+00:00"
+      }
+    },
+    {
+      "rank": 20,
+      "slug": "rezi-12",
+      "name": "Rezi 12",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#9 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/rezi-12",
+      "icons": [
+        "https://metaradar.gg/images/weapons/rezi-12.webp",
+        "https://metaradar.gg/icons/rezi-12.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "EXP Firelite 12"
+          },
+          {
+            "slot": "Barrel",
+            "name": "ZLR 12GA Ported 21\""
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "XRK Bygone-39"
+          },
+          {
+            "slot": "Stock",
+            "name": "No Stock"
+          },
+          {
+            "slot": "Guard",
+            "name": "Demo Service-12G"
+          }
+        ],
+        "shareCode": "C03-FTTCP-X11",
+        "updatedAt": "2026-12-10T21:52:25.616+00:00"
+      }
+    },
+    {
+      "rank": 21,
+      "slug": "oden",
+      "name": "Oden",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#10 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/oden",
+      "icons": [
+        "https://metaradar.gg/images/weapons/oden.webp",
+        "https://metaradar.gg/icons/oden.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Lonewolf Holo"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "TV Multical-77"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Rockfall-900 Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Mag"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "12.7x55mm High Velocity"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-12-10T21:51:52.891+00:00"
+      }
+    },
+    {
+      "rank": 22,
+      "slug": "krait-p68",
+      "name": "Krait P68",
+      "class": "Pistols",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#10 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/krait-p68",
+      "icons": [
+        "https://metaradar.gg/images/weapons/krait-p68.webp",
+        "https://metaradar.gg/icons/krait-p68.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SFO Proto-33"
+          },
+          {
+            "slot": "Barrel",
+            "name": "XRK DOC-40 6\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "20 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Shonay R-Wrap"
+          }
+        ],
+        "shareCode": "P03-3YHFT-QL11",
+        "updatedAt": "2026-12-10T21:52:26.973+00:00"
+      }
+    },
+    {
+      "rank": 23,
+      "slug": "hyeon-burst",
+      "name": "Hyeon Burst",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#11 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/hyeon-burst",
+      "icons": [
+        "https://metaradar.gg/images/weapons/hyeon-burst.webp",
+        "https://metaradar.gg/icons/hyeon-burst.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Mugi Seungri-0P 609mm"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "HYN-Meipeul"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "6.8x43mm High Velocity"
+          }
+        ],
+        "shareCode": "A09-3KB4J-C2AT3-3P11",
+        "updatedAt": "2026-12-10T21:52:27.553+00:00"
+      }
+    },
+    {
+      "rank": 24,
+      "slug": "mar-9",
+      "name": "MAR-9",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#12 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/mar-9",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mar-9.webp",
+        "https://metaradar.gg/icons/mar-9.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Locus PX3 Canted"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "EXP Undertow Gen. 2"
+          },
+          {
+            "slot": "Barrel",
+            "name": "LM Class 6 HBL"
+          },
+          {
+            "slot": "Magazine",
+            "name": "30 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Hanbit Wrap 76"
+          }
+        ],
+        "shareCode": "M02-2R4N6-PWBNF-11",
+        "updatedAt": "2026-12-10T21:52:26.822+00:00"
+      }
+    },
+    {
+      "rank": 25,
+      "slug": "apoc-338",
+      "name": "APOC-338",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#13 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/apoc-338",
+      "icons": [
+        "https://metaradar.gg/images/weapons/apoc-338.webp",
+        "https://metaradar.gg/icons/apoc-338.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Helios Holo"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "TV Multical-77"
+          },
+          {
+            "slot": "Barrel",
+            "name": "SA Trident 24.5\""
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "FSS TCB-1 Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "EXP Arc-7 Stock"
+          }
+        ],
+        "shareCode": "L02-VJU6U-6MEJ1",
+        "updatedAt": "2026-12-10T21:52:28.156+00:00"
+      }
+    },
+    {
+      "rank": 26,
+      "slug": "warlord",
+      "name": "Warlord",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#11 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/warlord",
+      "icons": [
+        "https://metaradar.gg/images/weapons/warlord.webp",
+        "https://metaradar.gg/icons/warlord.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "WX-600 Choke"
+          },
+          {
+            "slot": "Barrel",
+            "name": "NK Gangta-12G"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Mire-50 Tac Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "Bruen 22-LPW"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "12 Gauge Slug"
+          }
+        ],
+        "shareCode": "C04-21WSP-A93CU-VW71",
+        "updatedAt": "2026-12-10T21:52:27.625+00:00"
+      }
+    },
+    {
+      "rank": 27,
+      "slug": "sang-9mm",
+      "name": "Sang 9mm",
+      "class": "Pistols",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#12 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/sang-9mm",
+      "icons": [
+        "https://metaradar.gg/images/weapons/sang-9mm.webp",
+        "https://metaradar.gg/icons/sang-9mm.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SFO Proto-33"
+          },
+          {
+            "slot": "Barrel",
+            "name": "TT CP-9mm Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "17 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "XRK M-Line Grip"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "9mm Parabellum High Velocity"
+          }
+        ],
+        "shareCode": "P04-3K9Y5-JZM9L-T311",
+        "updatedAt": "2026-12-10T21:52:27.128+00:00"
+      }
+    },
+    {
+      "rank": 28,
+      "slug": "oris-8-6",
+      "name": "Oris 8.6",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#14 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/oris-8-6",
+      "icons": [
+        "https://metaradar.gg/images/weapons/oris-8-6.webp",
+        "https://metaradar.gg/icons/oris-8-6.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Helios Holo"
+          },
+          {
+            "slot": "Barrel",
+            "name": "EXP Shadow-70 14\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "20 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Bruen C-Wrap 60"
+          },
+          {
+            "slot": "Bolt",
+            "name": "Lightfire-5 Quick Bolt"
+          }
+        ],
+        "shareCode": "M01-Y1K6I-VQN55",
+        "updatedAt": "2026-12-10T21:52:28.086+00:00"
+      }
+    },
+    {
+      "rank": 29,
+      "slug": "type-73",
+      "name": "Type 73",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#15 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/type-73",
+      "icons": [
+        "https://metaradar.gg/images/weapons/type-73.webp",
+        "https://metaradar.gg/icons/type-73.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Helios Holo"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Gauge-12 Mono"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Haebang ET-9D 772mm"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Assault-L5 Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "FTAC RZR0 Stock"
+          }
+        ],
+        "shareCode": "L04-VJU46-5X391",
+        "updatedAt": "2026-12-10T21:52:28.603+00:00"
+      }
+    },
+    {
+      "rank": 30,
+      "slug": "signal-50",
+      "name": "Signal 50",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#3 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/signal-50",
+      "icons": [
+        "https://metaradar.gg/images/weapons/signal-50.webp",
+        "https://metaradar.gg/icons/signal-50.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Schlager 7X"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS HOC-30"
+          },
+          {
+            "slot": "Barrel",
+            "name": "MR50 Tyrant 29\""
+          },
+          {
+            "slot": "Stock",
+            "name": "Cronen SN-PAD50"
+          },
+          {
+            "slot": "Ammunition",
+            "name": ".50 Cal High Velocity"
+          }
+        ],
+        "shareCode": "R02-43RSL-YTSQ8-U511",
+        "updatedAt": "2026-12-10T21:52:27.901+00:00"
+      }
+    }
+  ]
+}
