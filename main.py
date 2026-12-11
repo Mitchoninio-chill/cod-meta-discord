@@ -229,10 +229,20 @@ def create_description(game_name, weapons, alerts, page_url):
 
 def create_compact_description(game_name, weapons, alerts, page_url):
     updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
+    class_names = {
+        "AR": "Fusil d'assaut",
+        "SMG": "Mitraillette",
+        "SR": "Fusil de précision",
+        "LMG": "Mitrailleuse",
+        "MR": "Fusil tactique",
+        "SG": "Fusil à pompe",
+        "Pistols": "Pistolet",
+    }
 
     lines = [
         f"<b>🎯 TOP 10 DES ARMES MÉTA — {game_name.upper()}</b>",
         f"🗓️ Mise à jour : {updated_at}",
+        "📋 Classement et configurations directement dans Discord",
         "",
         "━━━━━━━━━━━━━━━━━━",
         "",
@@ -252,29 +262,46 @@ def create_compact_description(game_name, weapons, alerts, page_url):
 
     medals = {1: "🥇", 2: "🥈", 3: "🥉"}
 
-    for index, weapon in enumerate(weapons):
+    for weapon in weapons:
         rank = rank_value(weapon)
         name = weapon.get("name", "Arme")
         tier = weapon.get("tier") or weapon.get("tierLetter") or "Non précisé"
-        attachments = get_attachments(weapon)
+        category = class_names.get(weapon.get("class"), weapon.get("class") or "Non précisée")
+        role = weapon.get("role") or "Non précisé"
         build = weapon.get("build") or {}
-        code = build.get("shareCode") or "Non disponible"
+        attachments = build.get("attachments") or []
+        code = build.get("shareCode")
         prefix = medals.get(rank, f"#{rank}")
 
         lines.extend([
-            f"<b>{prefix} ARME : {name}</b>",
-            f"🏅 Catégorie : {tier}",
+            f"<b>{prefix} {name}</b>",
+            f"🏷️ Type : {category}",
+            f"⭐ Niveau : {tier}",
+            f"🎮 Utilisation : {role}",
             "",
-            "<b>🧩 ACCESSOIRES</b>",
-            *([f"• {attachment}" for attachment in attachments] if attachments else ["• Non disponibles"]),
+            "<b>🧩 ACCESSOIRES À ÉQUIPER</b>",
+        ])
+
+        if attachments:
+            for attachment in attachments:
+                if isinstance(attachment, dict):
+                    slot = attachment.get("slot") or "Accessoire"
+                    attachment_name = attachment.get("name") or attachment.get("label") or "Non précisé"
+                    lines.append(f"• {slot} : {attachment_name}")
+                else:
+                    lines.append(f"• {attachment}")
+        else:
+            lines.append("• Configuration non disponible")
+
+        lines.extend([
             "",
-            f"<b>🔢 CODE : <code>{code}</code></b>",
+            f"🔢 Code de configuration : <code>{code}</code>" if code else "🔢 Code de configuration : non fourni par MetaRadar",
             "",
             "━━━━━━━━━━━━━━━━━━",
             "",
         ])
 
-    lines.append(f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>')
+    lines.append(f'<a href="{page_url}">🔗 Source et détails complémentaires : MetaRadar</a>')
     return "<br/>".join(lines)
 
 def make_feed(game_slug, config, data, previous):
@@ -316,7 +343,7 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_version = "mee6-mw4-format-v7" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
+    guid_version = "mee6-mw4-format-v8" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
     guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
