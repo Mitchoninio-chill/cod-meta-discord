@@ -302,7 +302,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
         ])
 
     lines.append(f"[🔗 Source et détails complémentaires : MetaRadar]({page_url})")
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 def make_feed(game_slug, config, data, previous):
     weapons = get_top_weapons(data)
@@ -343,7 +343,7 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_version = "mee6-mw4-format-v12" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
+    guid_version = "mee6-mw4-format-v13" if game_slug == "modernwarfare4" else ("mee6-compact-v5" if game_slug == "warzone" else "mee6-compact-v3")
     guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
