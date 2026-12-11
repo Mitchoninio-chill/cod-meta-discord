@@ -1,0 +1,1817 @@
+{
+  "attribution": {
+    "text": "Data by MetaRadar",
+    "url": "https://metaradar.gg/blackops7/meta",
+    "html": "<a href=\"https://metaradar.gg/blackops7/meta\">Data by MetaRadar</a>",
+    "terms": "https://metaradar.gg/developers"
+  },
+  "game": {
+    "slug": "blackops7",
+    "name": "Black Ops 7",
+    "shortName": "BO7",
+    "url": "https://metaradar.gg/blackops7/meta"
+  },
+  "season": "Season 6",
+  "updatedAt": "2026-12-10T21:51:55.741+00:00",
+  "latestPatch": {
+    "title": "Call of Duty: Black Ops 7 Season 06 Patch Notes",
+    "date": "2026-10-14",
+    "url": "https://metaradar.gg/blackops7/patches/45"
+  },
+  "classes": [
+    {
+      "code": "AR",
+      "label": "Assault Rifles"
+    },
+    {
+      "code": "SMG",
+      "label": "SMGs"
+    },
+    {
+      "code": "SR",
+      "label": "Sniper Rifles"
+    },
+    {
+      "code": "LMG",
+      "label": "LMGs"
+    },
+    {
+      "code": "MR",
+      "label": "Marksman Rifles"
+    },
+    {
+      "code": "SG",
+      "label": "Shotguns"
+    },
+    {
+      "code": "Pistols",
+      "label": "Pistols"
+    }
+  ],
+  "weapons": [
+    {
+      "rank": 1,
+      "slug": "fg42",
+      "name": "FG42",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/fg42",
+      "icons": [
+        "https://metaradar.gg/images/weapons/fg42.webp",
+        "https://metaradar.gg/icons/fg42.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "VAS 8mm Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "18\" Elapse Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Severance Handguard"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Tress Grip"
+          }
+        ],
+        "shareCode": "A16-34FKK-5XQ7D-11",
+        "updatedAt": "2026-12-10T21:51:56.817+00:00"
+      }
+    },
+    {
+      "rank": 2,
+      "slug": "vmp",
+      "name": "VMP",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/vmp",
+      "icons": [
+        "https://metaradar.gg/images/weapons/vmp.webp",
+        "https://metaradar.gg/icons/vmp.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "14.6\" Nocturnal-VI Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Sapper Guard Handstop"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "MFS Tactical Command Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Flout Heavy Pad"
+          }
+        ],
+        "shareCode": "S14-6U9A9-NL11",
+        "updatedAt": "2026-12-10T21:51:55.443+00:00"
+      }
+    },
+    {
+      "rank": 3,
+      "slug": "kogot-7",
+      "name": "Kogot-7",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/kogot-7",
+      "icons": [
+        "https://metaradar.gg/images/weapons/kogot-7.webp",
+        "https://metaradar.gg/icons/kogot-7.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SWF Tishina-11"
+          },
+          {
+            "slot": "Barrel",
+            "name": "13.5\" Canis-05 Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Stock",
+            "name": "EMT3 Radix Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "3mW Motion Strike Laser"
+          }
+        ],
+        "shareCode": "S10-3VBPU-N7U11",
+        "updatedAt": "2026-12-10T21:51:55.446+00:00"
+      }
+    },
+    {
+      "rank": 4,
+      "slug": "vx-compact",
+      "name": "VX Compact",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/vx-compact",
+      "icons": [
+        "https://metaradar.gg/images/weapons/vx-compact.webp",
+        "https://metaradar.gg/icons/vx-compact.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "11.5\" R-Vault Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Inclination Extended Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Dobbins Grip"
+          }
+        ],
+        "shareCode": "A14-34FC5-F9UQY-11",
+        "updatedAt": "2026-12-10T21:51:56.777+00:00"
+      }
+    },
+    {
+      "rank": 5,
+      "slug": "m15-mod-0",
+      "name": "M15 MOD 0",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#3 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/m15-mod-0",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m15-mod-0.webp",
+        "https://metaradar.gg/icons/m15-mod-0.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "LTI Stentorian Brake"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Hexcut Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Wander-3V Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "MFS 5.56 NATO FMJ"
+          }
+        ],
+        "shareCode": "A01-21WSG-NXQTR-3Y11",
+        "updatedAt": "2026-12-10T21:51:56.835+00:00"
+      }
+    },
+    {
+      "rank": 6,
+      "slug": "m10-breacher",
+      "name": "M10 Breacher",
+      "class": "SG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#3 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/m10-breacher",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m10-breacher.webp",
+        "https://metaradar.gg/icons/m10-breacher.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "M10 CQB Choke"
+          },
+          {
+            "slot": "Barrel",
+            "name": "17.4\" Redwell-5K Barrel"
+          },
+          {
+            "slot": "Stock",
+            "name": "M10 Breacher Argus Lever"
+          },
+          {
+            "slot": "Laser",
+            "name": "2mW Adaptive Tactical Laser"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Pump Guide Rod"
+          }
+        ],
+        "shareCode": "C01-3LZ1S-W9Y11",
+        "updatedAt": "2026-12-10T21:51:55.441+00:00"
+      }
+    },
+    {
+      "rank": 7,
+      "slug": "shadow-sk",
+      "name": "Shadow SK",
+      "class": "SR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#1 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/shadow-sk",
+      "icons": [
+        "https://metaradar.gg/images/weapons/shadow-sk.webp",
+        "https://metaradar.gg/icons/shadow-sk.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SWF Tishina-11"
+          },
+          {
+            "slot": "Barrel",
+            "name": "17\" Thrust Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "E-3 Billet Skeleton Grip"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "LW Trigger"
+          },
+          {
+            "slot": "Comb",
+            "name": "Shadow SK 12-Gauge Masterkey"
+          }
+        ],
+        "shareCode": "R02-AA94E-63XBA-11",
+        "updatedAt": "2026-12-10T21:52:00.316+00:00"
+      }
+    },
+    {
+      "rank": 8,
+      "slug": "sturmwolf-45",
+      "name": "Sturmwolf 45",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#4 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/sturmwolf-45",
+      "icons": [
+        "https://metaradar.gg/images/weapons/sturmwolf-45.webp",
+        "https://metaradar.gg/icons/sturmwolf-45.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Bowen .45 Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "14.8\" Perigee Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Lateral Precision Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "EMT3 Agile Laser"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "45 Cal Overpressured"
+          }
+        ],
+        "shareCode": "S07-2JD6Z-MRN3V-7Q11",
+        "updatedAt": "2026-12-10T21:51:58.042+00:00"
+      }
+    },
+    {
+      "rank": 9,
+      "slug": "voyak-kt-3",
+      "name": "Voyak KT-3",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#4 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/voyak-kt-3",
+      "icons": [
+        "https://metaradar.gg/images/weapons/voyak-kt-3.webp",
+        "https://metaradar.gg/icons/voyak-kt-3.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Path Net Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "V-Last Control Pad"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Buffer Spring"
+          }
+        ],
+        "shareCode": "A09-9IS9L-Q151",
+        "updatedAt": "2026-12-10T21:51:59.264+00:00"
+      }
+    },
+    {
+      "rank": 10,
+      "slug": "ryden-45k",
+      "name": "Ryden 45K",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#5 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/ryden-45k",
+      "icons": [
+        "https://metaradar.gg/images/weapons/ryden-45k.webp",
+        "https://metaradar.gg/icons/ryden-45k.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "12\" Vienna Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Stock",
+            "name": "VAS Interlock Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "EMT3 Agile Laser"
+          }
+        ],
+        "shareCode": "S01-949N7-BXJ11",
+        "updatedAt": "2026-12-10T21:51:59.022+00:00"
+      }
+    },
+    {
+      "rank": 11,
+      "slug": "ak-27",
+      "name": "AK-27",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#5 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/ak-27",
+      "icons": [
+        "https://metaradar.gg/images/weapons/ak-27.webp",
+        "https://metaradar.gg/icons/ak-27.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Eclipse 7.62 Brake"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Czar Control Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Pugil Heavy Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "3mW Motion Strike Laser"
+          }
+        ],
+        "shareCode": "A02-94P94-7TS11",
+        "updatedAt": "2026-12-10T21:52:00.073+00:00"
+      }
+    },
+    {
+      "rank": 12,
+      "slug": "peacekeeper-mk1",
+      "name": "Peacekeeper Mk1",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#6 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/peacekeeper-mk1",
+      "icons": [
+        "https://metaradar.gg/images/weapons/peacekeeper-mk1.webp",
+        "https://metaradar.gg/icons/peacekeeper-mk1.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Lethal Tools ELO"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "EAM Steady-90 Grip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "DiveEdge-7 Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Vagrant-93 Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Peacekeeper MK1 Gauss Accelerator"
+          }
+        ],
+        "shareCode": "A06-AV21D-EEF91",
+        "updatedAt": "2026-12-10T21:52:00.745+00:00"
+      }
+    },
+    {
+      "rank": 13,
+      "slug": "tr51-para",
+      "name": "TR51 PARA",
+      "class": "AR",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#7 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/tr51-para",
+      "icons": [
+        "https://metaradar.gg/images/weapons/tr51-para.webp",
+        "https://metaradar.gg/icons/tr51-para.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Greaves TI-762"
+          },
+          {
+            "slot": "Barrel",
+            "name": "20\" Sufferance Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "EAM Steady-90 Grip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "EAM Alacrity Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "No Stock"
+          }
+        ],
+        "shareCode": "A17-6R1F9-9H11",
+        "updatedAt": "2026-12-10T21:52:02.388+00:00"
+      }
+    },
+    {
+      "rank": 14,
+      "slug": "gremlin",
+      "name": "Gremlin",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#6 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/gremlin",
+      "icons": [
+        "https://metaradar.gg/images/weapons/gremlin.webp",
+        "https://metaradar.gg/icons/gremlin.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Hawker Hybrid .45"
+          },
+          {
+            "slot": "Barrel",
+            "name": "9\" MFS Cestus Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Procural Extended Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Saber Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Rhapsody Stock"
+          }
+        ],
+        "shareCode": "S16-75QMG-W11",
+        "updatedAt": "2026-12-10T21:52:01.533+00:00"
+      }
+    },
+    {
+      "rank": 15,
+      "slug": "sg-12",
+      "name": "SG-12",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#7 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/sg-12",
+      "icons": [
+        "https://metaradar.gg/images/weapons/sg-12.webp",
+        "https://metaradar.gg/icons/sg-12.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Akita Full Bore-12"
+          },
+          {
+            "slot": "Barrel",
+            "name": "18\" Crit-Strike Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Dashbound Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Beadline Tactical Pad"
+          },
+          {
+            "slot": "Laser",
+            "name": "MFS Pulse Fire Taclight"
+          }
+        ],
+        "shareCode": "C05-GQ9FX-WV711",
+        "updatedAt": "2026-12-10T21:52:01.512+00:00"
+      }
+    },
+    {
+      "rank": 16,
+      "slug": "mammoth",
+      "name": "MAMMOTH",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#8 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/mammoth",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mammoth.webp",
+        "https://metaradar.gg/icons/mammoth.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "HDR-762 Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Formative Belt Fed"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Alliance Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "1mW Instinct Laser Array"
+          }
+        ],
+        "shareCode": "L10-BRVRN-M8W11",
+        "updatedAt": "2026-12-10T21:52:03.405+00:00"
+      }
+    },
+    {
+      "rank": 17,
+      "slug": "m34-novaline",
+      "name": "M34 Novaline",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#9 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/m34-novaline",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m34-novaline.webp",
+        "https://metaradar.gg/icons/m34-novaline.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Greaves A-762"
+          },
+          {
+            "slot": "Barrel",
+            "name": "15\" Cyclops-03 Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Ironhold Angled Grip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Cougar Draw Grip"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Bolt Carrier Group"
+          }
+        ],
+        "shareCode": "M03-8BBZT-W131",
+        "updatedAt": "2026-12-10T21:52:03.435+00:00"
+      }
+    },
+    {
+      "rank": 18,
+      "slug": "mk35-isr",
+      "name": "MK35 ISR",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#10 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/mk35-isr",
+      "icons": [
+        "https://metaradar.gg/images/weapons/MK35ISR_HUD_Icon_BO7.webp",
+        "https://metaradar.gg/icons/mk35-isr.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Barrel",
+            "name": "19\" MFS Nightfall Suppressed Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Sarsen Sprint Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "1mW Instinct Laser Array"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Bolt Carrier Group"
+          }
+        ],
+        "shareCode": "A12-6HQ8C-ZZB31",
+        "updatedAt": "2026-12-10T21:52:04.075+00:00"
+      }
+    },
+    {
+      "rank": 19,
+      "slug": "razor-9mm",
+      "name": "Razor 9mm",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#8 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/razor-9mm",
+      "icons": [
+        "https://metaradar.gg/images/weapons/razer-9mm.webp",
+        "https://metaradar.gg/icons/razor-9mm.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Lethal Tools ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "13\" RL-Genesys Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Stock",
+            "name": "RWL Stability Pad"
+          }
+        ],
+        "shareCode": "S03-AV7BU-H4T71",
+        "updatedAt": "2026-12-10T21:52:03.589+00:00"
+      }
+    },
+    {
+      "rank": 20,
+      "slug": "dravec-45",
+      "name": "Dravec 45",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#9 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/dravec-45",
+      "icons": [
+        "https://metaradar.gg/images/weapons/dravec-45.webp",
+        "https://metaradar.gg/icons/dravec-45.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Bowen .45 Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "19\" EAM Horizon Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Herald-Z1 Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Endurance Ld-6 Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "MFS Agile Laser Pro"
+          }
+        ],
+        "shareCode": "S04-BH8NV-G6S11",
+        "updatedAt": "2026-12-10T21:52:03.748+00:00"
+      }
+    },
+    {
+      "rank": 21,
+      "slug": "mk-78",
+      "name": "Mk. 78",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#11 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/mk-78",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mk-78.webp",
+        "https://metaradar.gg/icons/mk-78.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Lethal Tools ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "MFS Heatshield Belt Fed"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Trailblaze Grip"
+          }
+        ],
+        "shareCode": "L01-5XS3F-NZHD1",
+        "updatedAt": "2026-12-10T21:52:04.778+00:00"
+      }
+    },
+    {
+      "rank": 22,
+      "slug": "vst",
+      "name": "VST",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#10 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/vst",
+      "icons": [
+        "https://metaradar.gg/images/weapons/VST_HUD_Icon_BO7.webp",
+        "https://metaradar.gg/icons/vst.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Hawker Series 45"
+          },
+          {
+            "slot": "Barrel",
+            "name": "14\" LTI Expedition Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Lateral Precision Grip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Amplify Extended Mag I"
+          },
+          {
+            "slot": "Stock",
+            "name": "VAS Blench Pad"
+          }
+        ],
+        "shareCode": "S12-2ED5S-FU11",
+        "updatedAt": "2026-12-10T21:52:04.552+00:00"
+      }
+    },
+    {
+      "rank": 23,
+      "slug": "mpc-25",
+      "name": "MPC-25",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#11 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/mpc-25",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mpc-25.webp",
+        "https://metaradar.gg/icons/mpc-25.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Magnate Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Medusa Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "EMT3 Agile Laser"
+          }
+        ],
+        "shareCode": "S06-963PD-F8B11",
+        "updatedAt": "2026-12-10T21:52:04.667+00:00"
+      }
+    },
+    {
+      "rank": 24,
+      "slug": "egrt-17",
+      "name": "EGRT-17",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#12 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/egrt-17",
+      "icons": [
+        "https://metaradar.gg/images/weapons/egrt-17.webp",
+        "https://metaradar.gg/icons/egrt-17.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Nanite Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Frigate Control Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Buffer Spring"
+          }
+        ],
+        "shareCode": "A07-9PP5C-BH31",
+        "updatedAt": "2026-12-10T21:52:07.324+00:00"
+      }
+    },
+    {
+      "rank": 25,
+      "slug": "mxr-17",
+      "name": "MXR-17",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#13 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/mxr-17",
+      "icons": [
+        "https://metaradar.gg/images/weapons/mxr-17.webp",
+        "https://metaradar.gg/icons/mxr-17.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Greaves Ti-762"
+          },
+          {
+            "slot": "Barrel",
+            "name": "20\" Imperial Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "MFS Semi-Auto Fast Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Fissure Grip"
+          }
+        ],
+        "shareCode": "A03-9SJFP-4N11",
+        "updatedAt": "2026-12-10T21:52:07.971+00:00"
+      }
+    },
+    {
+      "rank": 26,
+      "slug": "rev-46",
+      "name": "REV-46",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#12 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/rev-46",
+      "icons": [
+        "https://metaradar.gg/images/weapons/rev-46.webp",
+        "https://metaradar.gg/icons/rev-46.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Lethal Tools ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "Caudal Target Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Force Stabilizer Handstop"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Cawdor Extended Mag"
+          }
+        ],
+        "shareCode": "S09-AUZDI-IDGB1",
+        "updatedAt": "2026-12-10T21:52:06.995+00:00"
+      }
+    },
+    {
+      "rank": 27,
+      "slug": "maddox-rfb",
+      "name": "Maddox RFB",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#14 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/maddox-rfb",
+      "icons": [
+        "https://metaradar.gg/images/weapons/maddox-rfb.webp",
+        "https://metaradar.gg/icons/maddox-rfb.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Furrow Control Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Buffer Spring"
+          }
+        ],
+        "shareCode": "A11-34FK5-FBS5Y-31",
+        "updatedAt": "2026-12-10T21:52:08.505+00:00"
+      }
+    },
+    {
+      "rank": 28,
+      "slug": "carbon-57",
+      "name": "Carbon 57",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#13 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/carbon-57",
+      "icons": [
+        "https://metaradar.gg/images/weapons/carbon-57.webp",
+        "https://metaradar.gg/icons/carbon-57.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "14\" Rockleigh Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Carbon 57 Fabricator Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Bombus Quick Grip"
+          }
+        ],
+        "shareCode": "S05-9LQPQ-KB11",
+        "updatedAt": "2026-12-10T21:52:07.937+00:00"
+      }
+    },
+    {
+      "rank": 29,
+      "slug": "ds20-mirage",
+      "name": "DS20 Mirage",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#15 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/ds20-mirage",
+      "icons": [
+        "https://metaradar.gg/images/weapons/ds20-mirage.webp",
+        "https://metaradar.gg/icons/ds20-mirage.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "Force Stabilizer Handstop"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "A1-C Control Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Weighted Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Recoil Sync Unit"
+          }
+        ],
+        "shareCode": "A05-714KL-Z751",
+        "updatedAt": "2026-12-10T21:52:09.1+00:00"
+      }
+    },
+    {
+      "rank": 30,
+      "slug": "swordfish-a1",
+      "name": "Swordfish A1",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#16 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/swordfish-a1",
+      "icons": [
+        "https://metaradar.gg/images/weapons/swordfish-a1.webp",
+        "https://metaradar.gg/icons/swordfish-a1.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "R1-Splendor Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Amber-J Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Bolt Carrier Group"
+          }
+        ],
+        "shareCode": "M05-34FBY-R8S75-31",
+        "updatedAt": "2026-12-10T21:52:10.71+00:00"
+      }
+    },
+    {
+      "rank": 31,
+      "slug": "krs-7-62",
+      "name": "KRS-7.62",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#17 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/krs-7-62",
+      "icons": [
+        "https://metaradar.gg/images/weapons/krs-7-62.webp",
+        "https://metaradar.gg/icons/krs-7-62.webp"
+      ],
+      "build": {
+        "label": "Long range · Aggressive",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell 7.62 Brake"
+          },
+          {
+            "slot": "Barrel",
+            "name": "16.5\" VAS Allay Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Comb",
+            "name": "Bowen Lumet Comb"
+          }
+        ],
+        "shareCode": "M07-2TKMN-ZKAF9-11",
+        "updatedAt": "2026-12-10T21:52:09.725+00:00"
+      }
+    },
+    {
+      "rank": 32,
+      "slug": "xm325",
+      "name": "XM325",
+      "class": "LMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#18 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/xm325",
+      "icons": [
+        "https://metaradar.gg/images/weapons/xm325.webp",
+        "https://metaradar.gg/icons/xm325.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Titan-R 7.62 Compensator"
+          },
+          {
+            "slot": "Barrel",
+            "name": "18\" RistRauch S-100 Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Causeway Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "XM325 Titan Wield"
+          },
+          {
+            "slot": "Laser",
+            "name": "MFS Motion Strike Laser"
+          }
+        ],
+        "shareCode": "L02-8VFN5-PU511",
+        "updatedAt": "2026-12-10T21:52:11.423+00:00"
+      }
+    },
+    {
+      "rank": 33,
+      "slug": "cbrs-3",
+      "name": "CBRS-3",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#14 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/cbrs-3",
+      "icons": [
+        "https://metaradar.gg/images/weapons/cbrs-3.webp",
+        "https://metaradar.gg/icons/cbrs-3.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "15\" Redwell Parlay Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Redwell Sprocket Mag"
+          },
+          {
+            "slot": "Stock",
+            "name": "Corinth Control Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "EMT3 Agile Laser"
+          }
+        ],
+        "shareCode": "S15-3LZ3B-QHQ11",
+        "updatedAt": "2026-12-10T21:52:10.264+00:00"
+      }
+    },
+    {
+      "rank": 34,
+      "slug": "akita",
+      "name": "Akita",
+      "class": "SG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#15 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/akita",
+      "icons": [
+        "https://metaradar.gg/images/weapons/akita.webp",
+        "https://metaradar.gg/icons/akita.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Akita Full Bore-12"
+          },
+          {
+            "slot": "Barrel",
+            "name": "12\" Security Cipher Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Shell Carrier Extended I"
+          },
+          {
+            "slot": "Stock",
+            "name": "Venomous Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "Redwell Tactical Laser"
+          }
+        ],
+        "shareCode": "C03-3LZ3B-QAF11",
+        "updatedAt": "2026-12-10T21:52:10.916+00:00"
+      }
+    },
+    {
+      "rank": 35,
+      "slug": "m8a1",
+      "name": "M8A1",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#19 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/m8a1",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m8a1.webp",
+        "https://metaradar.gg/icons/m8a1.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "FANG Hoverpoint ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "M8A1 AutoStrike-X8 Conversion"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Sentinel Extended Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "G7-Launch Grip"
+          }
+        ],
+        "shareCode": "M01-2TKE9-MGA55-11",
+        "updatedAt": "2026-12-10T21:52:12.745+00:00"
+      }
+    },
+    {
+      "rank": 36,
+      "slug": "x9-maverick",
+      "name": "X9 Maverick",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#20 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/x9-maverick",
+      "icons": [
+        "https://metaradar.gg/images/weapons/x9-maverick.webp",
+        "https://metaradar.gg/icons/x9-maverick.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Lethal Tools ELO"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "Defense-H Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "14.6\" MFS Pulse Load+ Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Daedalus Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "3mW Motion Strike Laser"
+          }
+        ],
+        "shareCode": "A04-B6F7J-TY4B1",
+        "updatedAt": "2026-12-10T21:52:12.585+00:00"
+      }
+    },
+    {
+      "rank": 37,
+      "slug": "hawker-hx",
+      "name": "Hawker HX",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#2 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/hawker-hx",
+      "icons": [
+        "https://metaradar.gg/images/weapons/hawker-hx.webp",
+        "https://metaradar.gg/icons/hawker-hx.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SWF Tishina-11"
+          },
+          {
+            "slot": "Barrel",
+            "name": "26.1\" Absolution Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Auroral Light Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "5mw Lockstep Laser"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Light Bolt"
+          }
+        ],
+        "shareCode": "R05-E41LI-5T311",
+        "updatedAt": "2026-12-10T21:52:13.57+00:00"
+      }
+    },
+    {
+      "rank": 38,
+      "slug": "strider-300",
+      "name": "Strider 300",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#3 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/strider-300",
+      "icons": [
+        "https://metaradar.gg/images/weapons/Strider300_HUD_Icon_BO7.webp",
+        "https://metaradar.gg/icons/strider-300.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Monolithic Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "25\" Bowen Grooved Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Carnation Fast Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Hatch Quick Grip"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "300 WM Overpressured"
+          }
+        ],
+        "shareCode": null,
+        "updatedAt": "2026-11-04T13:46:41.744+00:00"
+      }
+    },
+    {
+      "rank": 39,
+      "slug": "velox-5-7",
+      "name": "Velox 5.7",
+      "class": "Pistols",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#16 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/velox-5-7",
+      "icons": [
+        "https://metaradar.gg/images/weapons/velox-5-7.webp",
+        "https://metaradar.gg/icons/velox-5-7.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Monolithic Suppressor"
+          },
+          {
+            "slot": "Barrel",
+            "name": "7.8\" Redwell T-Arrow Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Draco Reserve Extended II"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Quick Spine Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "AirGlide Target Laser"
+          }
+        ],
+        "shareCode": "P02-BH8S1-9K311",
+        "updatedAt": "2026-12-10T21:52:12.932+00:00"
+      }
+    },
+    {
+      "rank": 40,
+      "slug": "1911",
+      "name": "1911",
+      "class": "Pistols",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#17 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/1911",
+      "icons": [
+        "https://metaradar.gg/images/weapons/1911.webp",
+        "https://metaradar.gg/icons/1911.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "LTI Mini"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "MFS Overdrive Auto-Brake"
+          },
+          {
+            "slot": "Barrel",
+            "name": "6.4\" Long Slide Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Rigel Extended II"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "F4-Able Grip"
+          }
+        ],
+        "shareCode": "P07-5XHFB-BFTJ1",
+        "updatedAt": "2026-12-10T21:52:13.234+00:00"
+      }
+    },
+    {
+      "rank": 41,
+      "slug": "vs-recon",
+      "name": "VS Recon",
+      "class": "SR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#4 Sniper",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/vs-recon",
+      "icons": [
+        "https://metaradar.gg/images/weapons/vs-recon.webp",
+        "https://metaradar.gg/icons/vs-recon.webp"
+      ],
+      "build": {
+        "label": "Sniper",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "Greaves A-762"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "MFS R-Stop Handguard"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "R-1 Shelf Grip"
+          },
+          {
+            "slot": "Laser",
+            "name": "5mW Lockstep Laser"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Light Bolt"
+          }
+        ],
+        "shareCode": "R01-91MWF-2SQ11",
+        "updatedAt": "2026-12-10T21:52:14.999+00:00"
+      }
+    },
+    {
+      "rank": 42,
+      "slug": "warden-308",
+      "name": "Warden 308",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#21 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/warden-308",
+      "icons": [
+        "https://metaradar.gg/images/weapons/warden-308.webp",
+        "https://metaradar.gg/icons/warden-308.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Greaves Accuspot 3x"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "LTI-LM Brake"
+          },
+          {
+            "slot": "Barrel",
+            "name": "16.2\" Artemis-01 Barrel"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Partition Grip"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "MFS Snap Trigger"
+          }
+        ],
+        "shareCode": "M02-QMDD9-IK6J1",
+        "updatedAt": "2026-12-10T21:52:15.795+00:00"
+      }
+    }
+  ]
+}
