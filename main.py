@@ -290,26 +290,29 @@ def make_feed(game_slug, config, data, previous):
         "Data by MetaRadar."
     )
 
-    content = json.dumps(
-        [
-            {
-                "slug": weapon_id(weapon),
-                "signature": signature(weapon)
-            }
-            for weapon in weapons
-        ],
-        ensure_ascii=False,
-        sort_keys=True
+    current_state = [
+        {
+            "slug": weapon_id(weapon),
+            "signature": signature(weapon)
+        }
+        for weapon in weapons
+    ]
+    content = json.dumps(current_state, ensure_ascii=False, sort_keys=True)
+    previous_state = [
+        {
+            "slug": weapon_id(weapon),
+            "signature": signature(weapon)
+        }
+        for weapon in get_top_weapons(previous)
+    ] if previous else []
+    previous_content = json.dumps(
+        previous_state, ensure_ascii=False, sort_keys=True
     )
 
-    # Versionner le GUID pour que MEE6 reconnaisse le nouveau format
-    # comme une nouvelle notification, même si le classement n'a pas changé.
-    if game_slug in ("warzone", "modernwarfare4"):
-        content = "mee6-compact-v2|" + content
-
-    guid = hashlib.sha256(
-        content.encode("utf-8")
-    ).hexdigest()
+    # Un GUID par transition de méta : stable entre deux vérifications,
+    # différent si la méta change, même si elle revient à un ancien classement.
+    guid_source = "mee6-compact-v3|" + previous_content + "|" + content
+    guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
     if game_slug in ("warzone", "modernwarfare4"):
         title = (
@@ -328,29 +331,46 @@ def make_feed(game_slug, config, data, previous):
             config["name"], weapons, alerts, page_url
         )
 
-    item = ET.SubElement(channel, "item")
+    # Conserver les anciennes entrées RSS : MEE6 peut ainsi récupérer
+    # les changements même s'ils arrivent entre deux lectures du flux.
+    existing_items = []
+    if os.path.exists(config["feed"]):
+        try:
+            old_tree = ET.parse(config["feed"])
+            old_channel = old_tree.getroot().find("channel")
+            if old_channel is not None:
+                existing_items = old_channel.findall("item")
+        except (ET.ParseError, OSError):
+            existing_items = []
 
-    ET.SubElement(item, "title").text = title
+    known_guids = {
+        node.text for old_item in existing_items
+        if (node := old_item.find("guid")) is not None and node.text
+    }
 
-    ET.SubElement(item, "description").text = description
+    if guid not in known_guids:
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = title
+        ET.SubElement(item, "description").text = description
+        ET.SubElement(item, "link").text = page_url
+        ET.SubElement(item, "guid", isPermaLink="false").text = guid
+        ET.SubElement(item, "pubDate").text = format_datetime(
+            datetime.now(timezone.utc)
+        )
 
-    ET.SubElement(item, "link").text = page_url
+        for old_item in existing_items:
+            channel.append(old_item)
 
-    ET.SubElement(
-        item,
-        "guid",
-        isPermaLink="false"
-    ).text = guid
+        # Limiter la taille du flux tout en gardant un historique suffisant.
+        items = channel.findall("item")
+        for old_item in items[30:]:
+            channel.remove(old_item)
 
-    ET.SubElement(item, "pubDate").text = format_datetime(
-        datetime.now(timezone.utc)
-    )
-
-    ET.ElementTree(rss).write(
-        config["feed"],
-        encoding="utf-8",
-        xml_declaration=True
-    )
+        ET.ElementTree(rss).write(
+            config["feed"],
+            encoding="utf-8",
+            xml_declaration=True
+        )
 
     return len(weapons), alerts
 
