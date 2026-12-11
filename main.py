@@ -318,7 +318,8 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_source = "mee6-compact-v3|" + previous_content + "|" + content
+    guid_version = "mee6-compact-v4" if game_slug in ("warzone", "modernwarfare4") else "mee6-compact-v3"
+    guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
     if game_slug in ("warzone", "modernwarfare4"):
