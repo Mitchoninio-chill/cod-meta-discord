@@ -176,39 +176,52 @@ def detect_changes(current, previous):
 
 
 def create_description(game_name, weapons, alerts, page_url):
+    updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
+
     lines = [
-        f"<b>TOP 10 - META {game_name.upper()}</b>",
-        '<a href="https://metaradar.gg/">Source : MetaRadar</a>',
-        ""
+        f"<b>🎯 MÉTA {game_name.upper()} — TOP 10 DES ARMES</b>",
+        f"<b>Dernière mise à jour :</b> {updated_at}",
+        "<b>Source des données :</b> MetaRadar",
+        "",
     ]
 
     if alerts:
         lines.extend([
-            "<b>🚨 CHANGEMENTS DE META DÉTECTÉS</b>",
+            "<b>🚨 CE QUI A CHANGÉ DANS LA MÉTA</b>",
             *alerts,
-            ""
+            "",
         ])
+    else:
+        lines.extend([
+            "<b>ℹ️ Aucun changement détecté dans le Top 10 depuis la dernière vérification.</b>",
+            "",
+        ])
+
+    if not weapons:
+        lines.append("Aucune arme classée dans le Top 10 n'a été fournie par la source.")
 
     for weapon in weapons:
         rank = weapon.get("rank", "?")
         name = weapon.get("name", "Arme")
-        tier = weapon.get("tier", "?")
+        tier = weapon.get("tier") or weapon.get("tierLetter") or "Non précisé"
         attachments = get_attachments(weapon)
 
         build = weapon.get("build") or {}
         code = build.get("shareCode") or "Non disponible"
         url = weapon.get("url") or page_url
 
-        lines.append(
-            f'<b>#{rank} - <a href="{url}">{name}</a></b> ({tier})<br/>'
-            f"Accessoires : "
-            f"{', '.join(attachments) or 'Non disponibles'}<br/>"
-            f"Code : {code}<br/>"
-        )
+        lines.extend([
+            f'<b>#{rank} — <a href="{url}">{name}</a></b>',
+            f"<b>Niveau :</b> {tier}",
+            f"<b>Accessoires :</b> {', '.join(attachments) or 'Non disponibles'}",
+            f"<b>Code de configuration :</b> {code}",
+            "",
+        ])
 
-    lines.append(
-        '<a href="https://metaradar.gg/">Data by MetaRadar</a>'
-    )
+    lines.extend([
+        "<i>Les noms des armes et accessoires sont conservés dans leur appellation officielle en jeu.</i>",
+        f'<a href="{page_url}">Voir la méta complète sur MetaRadar</a>',
+    ])
 
     return "<br/>".join(lines)
 
