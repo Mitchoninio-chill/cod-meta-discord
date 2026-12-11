@@ -240,7 +240,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
     }
 
     lines = [
-        f"<b>🎯 TOP 10 DES ARMES MÉTA — {game_name.upper()}</b>",
+        f"**🎯 TOP 10 DES ARMES MÉTA — {game_name.upper()}**",
         f"🗓️ Mise à jour : {updated_at}",
         "📋 Classement et configurations directement dans Discord",
         "",
@@ -250,7 +250,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
 
     if alerts:
         lines.extend([
-            "<b>🚨 CHANGEMENTS DE LA MÉTA</b>",
+            "**🚨 CHANGEMENTS DE LA MÉTA**",
             *alerts,
             "",
             "━━━━━━━━━━━━━━━━━━",
@@ -274,12 +274,12 @@ def create_compact_description(game_name, weapons, alerts, page_url):
         prefix = medals.get(rank, f"#{rank}")
 
         lines.extend([
-            f"<b>{prefix} {name}</b>",
+            f"**{prefix} {name}**",
             f"🏷️ Type : {category}",
             f"⭐ Niveau : {tier}",
             f"🎮 Utilisation : {role}",
             "",
-            "<b>🧩 ACCESSOIRES À ÉQUIPER</b>",
+            "**🧩 ACCESSOIRES À ÉQUIPER**",
         ])
 
         if attachments:
@@ -295,14 +295,14 @@ def create_compact_description(game_name, weapons, alerts, page_url):
 
         lines.extend([
             "",
-            f"🔢 Code de configuration : <code>{code}</code>" if code else "🔢 Code de configuration : non fourni par MetaRadar",
+            f"🔢 Code de configuration : `{code}`" if code else "🔢 Code de configuration : non fourni par MetaRadar",
             "",
             "━━━━━━━━━━━━━━━━━━",
             "",
         ])
 
-    lines.append(f'<a href="{page_url}">🔗 Source et détails complémentaires : MetaRadar</a>')
-    return "<br/>".join(lines)
+    lines.append(f"[🔗 Source et détails complémentaires : MetaRadar]({page_url})")
+    return "\\n".join(lines)
 
 def make_feed(game_slug, config, data, previous):
     weapons = get_top_weapons(data)
@@ -343,7 +343,7 @@ def make_feed(game_slug, config, data, previous):
 
     # Un GUID par transition de méta : stable entre deux vérifications,
     # différent si la méta change, même si elle revient à un ancien classement.
-    guid_version = "mee6-mw4-format-v11" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
+    guid_version = "mee6-mw4-format-v12" if game_slug == "modernwarfare4" else ("mee6-compact-v4" if game_slug == "warzone" else "mee6-compact-v3")
     guid_source = guid_version + "|" + previous_content + "|" + content
     guid = hashlib.sha256(guid_source.encode("utf-8")).hexdigest()
 
