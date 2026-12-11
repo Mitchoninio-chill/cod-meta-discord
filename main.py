@@ -226,6 +226,52 @@ def create_description(game_name, weapons, alerts, page_url):
     return "<br/>".join(lines)
 
 
+
+def create_compact_description(game_name, weapons, alerts, page_url):
+    updated_at = datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC")
+
+    lines = [
+        f"<b>🎯 MÉTA {game_name.upper()} — TOP 10</b>",
+        f"🗓️ Mise à jour : {updated_at}",
+        "<b>Source :</b> MetaRadar",
+        "",
+    ]
+
+    if alerts:
+        lines.extend(["<b>🚨 CHANGEMENTS DE LA MÉTA</b>", *alerts, ""])
+    else:
+        lines.extend([
+            "<b>ℹ️ Aucun changement détecté depuis la dernière vérification.</b>",
+            "",
+        ])
+
+    lines.append("<b>🏆 TOP 10 DES ARMES</b>")
+
+    if not weapons:
+        lines.append("Aucune arme classée dans le Top 10 n'a été fournie par la source.")
+
+    for weapon in weapons:
+        rank = weapon.get("rank", "?")
+        name = weapon.get("name", "Arme")
+        tier = weapon.get("tier") or weapon.get("tierLetter") or "Non précisé"
+        attachments = get_attachments(weapon)
+        build = weapon.get("build") or {}
+        code = build.get("shareCode") or "Non disponible"
+        url = weapon.get("url") or page_url
+
+        lines.extend([
+            f'<b>#{rank} — <a href="{url}">{name}</a> ({tier})</b>',
+            f"<b>Accessoires :</b> {', '.join(attachments) or 'Non disponibles'}",
+            f"<b>Code :</b> {code}",
+            "",
+        ])
+
+    lines.extend([
+        f'<a href="{page_url}">🔗 Voir la méta complète sur MetaRadar</a>',
+    ])
+
+    return "<br/>".join(lines)
+
 def make_feed(game_slug, config, data, previous):
     weapons = get_top_weapons(data)
     alerts = detect_changes(weapons, previous)
@@ -256,25 +302,37 @@ def make_feed(game_slug, config, data, previous):
         sort_keys=True
     )
 
+    # Versionner le GUID pour que MEE6 reconnaisse le nouveau format
+    # comme une nouvelle notification, même si le classement n'a pas changé.
+    if game_slug in ("warzone", "modernwarfare4"):
+        content = "mee6-compact-v2|" + content
+
     guid = hashlib.sha256(
         content.encode("utf-8")
     ).hexdigest()
 
-    if alerts:
-        title = f"🚨 {config['name']} - META MODIFIÉE"
+    if game_slug in ("warzone", "modernwarfare4"):
+        title = (
+            f"🚨 {config['name']} — MÉTA MODIFIÉE"
+            if alerts else f"🎯 {config['name']} — MÉTA & TOP 10"
+        )
+        description = create_compact_description(
+            config["name"], weapons, alerts, page_url
+        )
     else:
-        title = config["title"]
+        title = (
+            f"🚨 {config['name']} - META MODIFIÉE"
+            if alerts else config["title"]
+        )
+        description = create_description(
+            config["name"], weapons, alerts, page_url
+        )
 
     item = ET.SubElement(channel, "item")
 
     ET.SubElement(item, "title").text = title
 
-    ET.SubElement(item, "description").text = create_description(
-        config["name"],
-        weapons,
-        alerts,
-        page_url
-    )
+    ET.SubElement(item, "description").text = description
 
     ET.SubElement(item, "link").text = page_url
 
