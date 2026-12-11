@@ -266,7 +266,7 @@ def create_compact_description(game_name, weapons, alerts, page_url):
             f"🏅 Catégorie : {tier}",
             "",
             "<b>🧩 ACCESSOIRES</b>",
-            *[f"• {attachment}" for attachment in attachments] if attachments else ["• Non disponibles"],
+            *([f"• {attachment}" for attachment in attachments] if attachments else ["• Non disponibles"]),
             "",
             f"<b>🔢 CODE : <code>{code}</code></b>",
             "",
