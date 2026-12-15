@@ -14,9 +14,9 @@
   "season": "Season 1 Reloaded",
   "updatedAt": "2026-12-15T00:09:15.512+00:00",
   "latestPatch": {
-    "title": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
-    "date": "2026-12-02",
-    "url": "https://metaradar.gg/modernwarfare4/patches/58"
+    "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+    "date": "2026-12-14",
+    "url": "https://metaradar.gg/modernwarfare4/patches/56"
   },
   "classes": [
     {
@@ -139,7 +139,7 @@
       "tier": "Meta",
       "tierLetter": "S",
       "role": "#2 Close range",
-      "change": null,
+      "change": "nerf",
       "url": "https://metaradar.gg/modernwarfare4/weapons/jak-12",
       "icons": [
         "https://metaradar.gg/icons/mw4--jak-12.webp",
@@ -268,7 +268,7 @@
       "tier": "Meta",
       "tierLetter": "S",
       "role": "#2 Long range",
-      "change": "nerf",
+      "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/mosin-nagant",
       "icons": [
         "https://metaradar.gg/icons/mw4--mosin-nagant.webp",
@@ -311,7 +311,7 @@
       "tier": "Meta",
       "tierLetter": "S",
       "role": "#3 Long range",
-      "change": null,
+      "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/cronen-osprey",
       "icons": [
         "https://metaradar.gg/icons/mw4--cronen-osprey.webp",
@@ -354,7 +354,7 @@
       "tier": "Meta",
       "tierLetter": "S",
       "role": "#4 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/axion",
       "icons": [
         "https://metaradar.gg/icons/mw4--axion.webp",
@@ -397,7 +397,7 @@
       "tier": "Meta",
       "tierLetter": "S",
       "role": "#5 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/hyeon-burst",
       "icons": [
         "https://metaradar.gg/icons/mw4--hyeon-burst.webp",
@@ -526,7 +526,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#7 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/type-73",
       "icons": [
         "https://metaradar.gg/icons/mw4--type-73.webp",
@@ -569,7 +569,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#8 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/patriot-xmr",
       "icons": [
         "https://metaradar.gg/icons/mw4--patriot-xmr.webp",
@@ -612,7 +612,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#9 Long range",
-      "change": "nerf",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/oris-8-6",
       "icons": [
         "https://metaradar.gg/icons/mw4--oris-8-6.webp",
@@ -655,7 +655,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#4 Close range",
-      "change": null,
+      "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/wz-55-striga",
       "icons": [
         "https://metaradar.gg/icons/mw4--wz-55-striga.webp",
@@ -698,7 +698,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#10 Long range",
-      "change": null,
+      "change": "buff",
       "url": "https://metaradar.gg/modernwarfare4/weapons/han-86",
       "icons": [
         "https://metaradar.gg/icons/mw4--han-86.webp",
@@ -870,7 +870,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#11 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/oden",
       "icons": [
         "https://metaradar.gg/icons/mw4--oden.webp",
@@ -913,7 +913,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#8 Close range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/x-58-nyx",
       "icons": [
         "https://metaradar.gg/icons/mw4--x-58-nyx.webp",
@@ -999,7 +999,7 @@
       "tier": "Very Good",
       "tierLetter": "A",
       "role": "#13 Long range",
-      "change": "buff",
+      "change": null,
       "url": "https://metaradar.gg/modernwarfare4/weapons/cronen-squall",
       "icons": [
         "https://metaradar.gg/icons/mw4--cronen-squall.webp",
