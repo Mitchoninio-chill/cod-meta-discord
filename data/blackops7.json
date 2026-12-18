@@ -12,7 +12,7 @@
     "url": "https://metaradar.gg/blackops7/meta"
   },
   "season": "Season 6",
-  "updatedAt": "2026-12-17T12:16:39.882+00:00",
+  "updatedAt": "2026-12-18T11:55:11.195+00:00",
   "latestPatch": {
     "title": "Call of Duty: Black Ops 7 Season 06 Patch Notes",
     "date": "2026-10-14",
@@ -88,7 +88,7 @@
           }
         ],
         "shareCode": "A16-34FKK-5XQ7D-11",
-        "updatedAt": "2026-12-17T12:16:41.174+00:00"
+        "updatedAt": "2026-12-18T11:55:12.451+00:00"
       }
     },
     {
@@ -130,11 +130,53 @@
           }
         ],
         "shareCode": "S14-6U9A9-NL11",
-        "updatedAt": "2026-12-17T12:16:39.617+00:00"
+        "updatedAt": "2026-12-18T11:55:10.941+00:00"
       }
     },
     {
       "rank": 3,
+      "slug": "kogot-7",
+      "name": "Kogot-7",
+      "class": "SMG",
+      "tier": "Meta",
+      "tierLetter": "S",
+      "role": "#2 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/blackops7/weapons/kogot-7",
+      "icons": [
+        "https://metaradar.gg/images/weapons/kogot-7.webp",
+        "https://metaradar.gg/icons/kogot-7.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Muzzle",
+            "name": "SWF Tishina-11"
+          },
+          {
+            "slot": "Barrel",
+            "name": "13.5\" Canis-05 Barrel"
+          },
+          {
+            "slot": "Underbarrel",
+            "name": "VAS Convergence Foregrip"
+          },
+          {
+            "slot": "Stock",
+            "name": "EMT3 Radix Stock"
+          },
+          {
+            "slot": "Laser",
+            "name": "3mW Motion Strike Laser"
+          }
+        ],
+        "shareCode": "S10-3VBPU-N7U11",
+        "updatedAt": "2026-12-18T11:55:11.165+00:00"
+      }
+    },
+    {
+      "rank": 4,
       "slug": "an-94",
       "name": "AN-94",
       "class": "AR",
@@ -176,7 +218,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "slug": "vx-compact",
       "name": "VX Compact",
       "class": "AR",
@@ -214,11 +256,11 @@
           }
         ],
         "shareCode": "A14-34FC5-F9UQY-11",
-        "updatedAt": "2026-12-17T12:16:41.497+00:00"
+        "updatedAt": "2026-12-18T11:55:12.356+00:00"
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "slug": "m15-mod-0",
       "name": "M15 MOD 0",
       "class": "AR",
@@ -256,17 +298,17 @@
           }
         ],
         "shareCode": "A01-21WSG-NXQTR-3Y11",
-        "updatedAt": "2026-12-17T12:16:41.194+00:00"
+        "updatedAt": "2026-12-18T11:55:12.352+00:00"
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "slug": "m10-breacher",
       "name": "M10 Breacher",
       "class": "SG",
       "tier": "Meta",
       "tierLetter": "S",
-      "role": "#2 Close range",
+      "role": "#3 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/m10-breacher",
       "icons": [
@@ -298,11 +340,11 @@
           }
         ],
         "shareCode": "C01-3LZ1S-W9Y11",
-        "updatedAt": "2026-12-17T12:16:39.489+00:00"
+        "updatedAt": "2026-12-18T11:55:12.506+00:00"
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "slug": "shadow-sk",
       "name": "Shadow SK",
       "class": "SR",
@@ -340,17 +382,17 @@
           }
         ],
         "shareCode": "R02-AA94E-63XBA-11",
-        "updatedAt": "2026-12-17T12:16:43.886+00:00"
+        "updatedAt": "2026-12-18T11:55:16+00:00"
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "slug": "sturmwolf-45",
       "name": "Sturmwolf 45",
       "class": "SMG",
       "tier": "Meta",
       "tierLetter": "S",
-      "role": "#3 Close range",
+      "role": "#4 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/sturmwolf-45",
       "icons": [
@@ -382,11 +424,11 @@
           }
         ],
         "shareCode": "S07-2JD6Z-MRN3V-7Q11",
-        "updatedAt": "2026-12-17T12:16:42.606+00:00"
+        "updatedAt": "2026-12-18T11:55:13.638+00:00"
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "slug": "voyak-kt-3",
       "name": "Voyak KT-3",
       "class": "AR",
@@ -424,17 +466,17 @@
           }
         ],
         "shareCode": "A09-9IS9L-Q151",
-        "updatedAt": "2026-12-17T12:16:44.28+00:00"
+        "updatedAt": "2026-12-18T11:55:15.315+00:00"
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "slug": "ryden-45k",
       "name": "Ryden 45K",
       "class": "SMG",
       "tier": "Meta",
       "tierLetter": "S",
-      "role": "#4 Close range",
+      "role": "#5 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/ryden-45k",
       "icons": [
@@ -466,11 +508,11 @@
           }
         ],
         "shareCode": "S01-949N7-BXJ11",
-        "updatedAt": "2026-12-17T12:16:43.078+00:00"
+        "updatedAt": "2026-12-18T11:55:14.699+00:00"
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "slug": "ak-27",
       "name": "AK-27",
       "class": "AR",
@@ -508,11 +550,11 @@
           }
         ],
         "shareCode": "A02-94P94-7TS11",
-        "updatedAt": "2026-12-17T12:16:46.185+00:00"
+        "updatedAt": "2026-12-18T11:55:16.275+00:00"
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "peacekeeper-mk1",
       "name": "Peacekeeper Mk1",
       "class": "AR",
@@ -550,11 +592,11 @@
           }
         ],
         "shareCode": "A06-AV21D-EEF91",
-        "updatedAt": "2026-12-17T12:16:46.109+00:00"
+        "updatedAt": "2026-12-18T11:55:16.726+00:00"
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "tr51-para",
       "name": "TR51 PARA",
       "class": "AR",
@@ -592,17 +634,17 @@
           }
         ],
         "shareCode": "A17-6R1F9-9H11",
-        "updatedAt": "2026-12-17T12:16:46.639+00:00"
+        "updatedAt": "2026-12-18T11:55:17.585+00:00"
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "slug": "gremlin",
       "name": "Gremlin",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#5 Close range",
+      "role": "#6 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/gremlin",
       "icons": [
@@ -614,37 +656,37 @@
         "attachments": [
           {
             "slot": "Muzzle",
-            "name": "LTI Stentorian Brake"
+            "name": "Hawker Hybrid .45"
           },
           {
             "slot": "Barrel",
-            "name": "14.5\" EAM Fortify Barrel"
+            "name": "9\" MFS Cestus Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "Procural Extended Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Saber Grip"
           },
           {
             "slot": "Stock",
-            "name": "Corticate Stock"
-          },
-          {
-            "slot": "Laser",
-            "name": "1mW Instinct Laser Array"
-          },
-          {
-            "slot": "Fire Mods",
-            "name": "Buffer Spring"
+            "name": "Rhapsody Stock"
           }
         ],
-        "shareCode": "S16-8UWVY-6FH31",
-        "updatedAt": "2026-12-17T12:16:46.649+00:00"
+        "shareCode": "S16-75QMG-W11",
+        "updatedAt": "2026-12-18T11:55:17.015+00:00"
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "slug": "sg-12",
       "name": "SG-12",
       "class": "SG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#6 Close range",
+      "role": "#7 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/sg-12",
       "icons": [
@@ -676,11 +718,11 @@
           }
         ],
         "shareCode": "C05-GQ9FX-WV711",
-        "updatedAt": "2026-12-17T12:16:46.985+00:00"
+        "updatedAt": "2026-12-18T11:55:17.434+00:00"
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
       "slug": "mammoth",
       "name": "MAMMOTH",
       "class": "LMG",
@@ -718,11 +760,11 @@
           }
         ],
         "shareCode": "L10-BRVRN-M8W11",
-        "updatedAt": "2026-12-17T12:16:49.122+00:00"
+        "updatedAt": "2026-12-18T11:55:18.676+00:00"
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "slug": "m34-novaline",
       "name": "M34 Novaline",
       "class": "MR",
@@ -760,11 +802,11 @@
           }
         ],
         "shareCode": "M03-8BBZT-W131",
-        "updatedAt": "2026-12-17T12:16:49.685+00:00"
+        "updatedAt": "2026-12-18T11:55:19.078+00:00"
       }
     },
     {
-      "rank": 18,
+      "rank": 19,
       "slug": "mk35-isr",
       "name": "MK35 ISR",
       "class": "AR",
@@ -802,17 +844,17 @@
           }
         ],
         "shareCode": "A12-6HQ8C-ZZB31",
-        "updatedAt": "2026-12-17T12:16:50.128+00:00"
+        "updatedAt": "2026-12-18T11:55:19.494+00:00"
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "slug": "razor-9mm",
       "name": "Razor 9mm",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#7 Close range",
+      "role": "#8 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/razor-9mm",
       "icons": [
@@ -844,17 +886,17 @@
           }
         ],
         "shareCode": "S03-AV7BU-H4T71",
-        "updatedAt": "2026-12-17T12:16:48.872+00:00"
+        "updatedAt": "2026-12-18T11:55:18.82+00:00"
       }
     },
     {
-      "rank": 20,
+      "rank": 21,
       "slug": "dravec-45",
       "name": "Dravec 45",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#8 Close range",
+      "role": "#9 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/dravec-45",
       "icons": [
@@ -886,11 +928,11 @@
           }
         ],
         "shareCode": "S04-BH8NV-G6S11",
-        "updatedAt": "2026-12-17T12:16:50.008+00:00"
+        "updatedAt": "2026-12-18T11:55:18.957+00:00"
       }
     },
     {
-      "rank": 21,
+      "rank": 22,
       "slug": "mk-78",
       "name": "Mk. 78",
       "class": "LMG",
@@ -907,38 +949,38 @@
         "label": "Long range",
         "attachments": [
           {
-            "slot": "Optic",
-            "name": "Lethal Tools ELO"
-          },
-          {
             "slot": "Muzzle",
-            "name": "Redwell Shade-X Suppressor"
+            "name": "Greaves A-762"
           },
           {
             "slot": "Underbarrel",
-            "name": "VAS Convergence Foregrip"
-          },
-          {
-            "slot": "Magazine",
-            "name": "MFS Heatshield Belt Fed"
+            "name": "EAM Steady-90 Grip"
           },
           {
             "slot": "Rear Grip",
             "name": "Trailblaze Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "Bowen Light Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Accelerated Recoil System"
           }
         ],
-        "shareCode": "L01-5XS3F-NZHD1",
-        "updatedAt": "2026-12-17T12:16:51.818+00:00"
+        "shareCode": "L01-45J1G-MS51",
+        "updatedAt": "2026-12-18T11:55:20.363+00:00"
       }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "slug": "vst",
       "name": "VST",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#9 Close range",
+      "role": "#10 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/vst",
       "icons": [
@@ -970,17 +1012,17 @@
           }
         ],
         "shareCode": "S12-2ED5S-FU11",
-        "updatedAt": "2026-12-17T12:16:50.671+00:00"
+        "updatedAt": "2026-12-18T11:55:19.697+00:00"
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "slug": "mpc-25",
       "name": "MPC-25",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#10 Close range",
+      "role": "#11 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/mpc-25",
       "icons": [
@@ -1012,11 +1054,11 @@
           }
         ],
         "shareCode": "S06-963PD-F8B11",
-        "updatedAt": "2026-12-17T12:16:51.092+00:00"
+        "updatedAt": "2026-12-18T11:55:20.08+00:00"
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "slug": "egrt-17",
       "name": "EGRT-17",
       "class": "AR",
@@ -1054,11 +1096,11 @@
           }
         ],
         "shareCode": "A07-9PP5C-BH31",
-        "updatedAt": "2026-12-17T12:16:53.979+00:00"
+        "updatedAt": "2026-12-18T11:55:22.3+00:00"
       }
     },
     {
-      "rank": 25,
+      "rank": 26,
       "slug": "mxr-17",
       "name": "MXR-17",
       "class": "AR",
@@ -1096,17 +1138,17 @@
           }
         ],
         "shareCode": "A03-9SJFP-4N11",
-        "updatedAt": "2026-12-17T12:16:54.106+00:00"
+        "updatedAt": "2026-12-18T11:55:22.47+00:00"
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "slug": "rev-46",
       "name": "REV-46",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#11 Close range",
+      "role": "#12 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/rev-46",
       "icons": [
@@ -1138,11 +1180,11 @@
           }
         ],
         "shareCode": "S09-AUZDI-IDGB1",
-        "updatedAt": "2026-12-17T12:16:54.11+00:00"
+        "updatedAt": "2026-12-18T11:55:21.976+00:00"
       }
     },
     {
-      "rank": 27,
+      "rank": 28,
       "slug": "maddox-rfb",
       "name": "Maddox RFB",
       "class": "AR",
@@ -1180,17 +1222,17 @@
           }
         ],
         "shareCode": "A11-34FK5-FBS5Y-31",
-        "updatedAt": "2026-12-17T12:16:56.617+00:00"
+        "updatedAt": "2026-12-18T11:55:23.614+00:00"
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "slug": "carbon-57",
       "name": "Carbon 57",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#12 Close range",
+      "role": "#13 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/carbon-57",
       "icons": [
@@ -1222,11 +1264,11 @@
           }
         ],
         "shareCode": "S05-9LQPQ-KB11",
-        "updatedAt": "2026-12-17T12:16:55.048+00:00"
+        "updatedAt": "2026-12-18T11:55:22.507+00:00"
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "slug": "ds20-mirage",
       "name": "DS20 Mirage",
       "class": "AR",
@@ -1264,11 +1306,11 @@
           }
         ],
         "shareCode": "A05-714KL-Z751",
-        "updatedAt": "2026-12-17T12:16:56.688+00:00"
+        "updatedAt": "2026-12-18T11:55:23.789+00:00"
       }
     },
     {
-      "rank": 30,
+      "rank": 31,
       "slug": "swordfish-a1",
       "name": "Swordfish A1",
       "class": "MR",
@@ -1306,11 +1348,11 @@
           }
         ],
         "shareCode": "M05-34FBY-R8S75-31",
-        "updatedAt": "2026-12-17T12:16:58.088+00:00"
+        "updatedAt": "2026-12-18T11:55:25.128+00:00"
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "slug": "krs-7-62",
       "name": "KRS-7.62",
       "class": "MR",
@@ -1324,35 +1366,35 @@
         "https://metaradar.gg/icons/krs-7-62.webp"
       ],
       "build": {
-        "label": "Long range · Aggressive",
+        "label": "Long range",
         "attachments": [
           {
-            "slot": "Muzzle",
-            "name": "LTI Stentorian Brake"
+            "slot": "Optic",
+            "name": "Eam IR-Viz Reflex"
           },
           {
-            "slot": "Barrel",
-            "name": "16.5\" VAS Allay Barrel"
+            "slot": "Muzzle",
+            "name": "Redwell Shade-X Suppressor"
           },
           {
             "slot": "Underbarrel",
             "name": "VAS Convergence Foregrip"
           },
           {
-            "slot": "Magazine",
-            "name": "Verity Quick Mag"
+            "slot": "Stock",
+            "name": "Iris Stable Stock"
           },
           {
-            "slot": "Comb",
-            "name": "Bowen Lumet Comb"
+            "slot": "Fire Mods",
+            "name": "Accelerated Recoil System"
           }
         ],
-        "shareCode": "M07-2TKMN-ZKAF9-11",
-        "updatedAt": "2026-12-17T12:16:57.01+00:00"
+        "shareCode": "M07-9CMJ5-6731",
+        "updatedAt": "2026-12-18T11:55:25.588792+00:00"
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "slug": "xm325",
       "name": "XM325",
       "class": "LMG",
@@ -1390,17 +1432,17 @@
           }
         ],
         "shareCode": "L02-8VFN5-PU511",
-        "updatedAt": "2026-12-17T12:16:59.593+00:00"
+        "updatedAt": "2026-12-18T11:55:25.765+00:00"
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "slug": "cbrs-3",
       "name": "CBRS-3",
       "class": "SMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#13 Close range",
+      "role": "#14 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/cbrs-3",
       "icons": [
@@ -1432,17 +1474,17 @@
           }
         ],
         "shareCode": "S15-3LZ3B-QHQ11",
-        "updatedAt": "2026-12-17T12:16:58.116+00:00"
+        "updatedAt": "2026-12-18T11:55:24.743+00:00"
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "slug": "akita",
       "name": "Akita",
       "class": "SG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#14 Close range",
+      "role": "#15 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/akita",
       "icons": [
@@ -1474,11 +1516,11 @@
           }
         ],
         "shareCode": "C03-3LZ3B-QAF11",
-        "updatedAt": "2026-12-17T12:16:58.458+00:00"
+        "updatedAt": "2026-12-18T11:55:25.305+00:00"
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "slug": "m8a1",
       "name": "M8A1",
       "class": "MR",
@@ -1495,32 +1537,32 @@
         "label": "Long range",
         "attachments": [
           {
-            "slot": "Optic",
-            "name": "FANG Hoverpoint ELO"
-          },
-          {
             "slot": "Muzzle",
-            "name": "Redwell Shade-X Suppressor"
+            "name": "RL-5.56 Brake"
           },
           {
-            "slot": "Barrel",
-            "name": "M8A1 AutoStrike-X8 Conversion"
-          },
-          {
-            "slot": "Magazine",
-            "name": "Sentinel Extended Mag"
+            "slot": "Underbarrel",
+            "name": "Force Stabilizer Handstop"
           },
           {
             "slot": "Rear Grip",
-            "name": "G7-Launch Grip"
+            "name": "Instinct Grip"
+          },
+          {
+            "slot": "Stock",
+            "name": "K&S Impact Stock"
+          },
+          {
+            "slot": "Fire Mods",
+            "name": "Buffer Spring"
           }
         ],
-        "shareCode": "M01-2TKE9-MGA55-11",
-        "updatedAt": "2026-12-17T12:17:00.822+00:00"
+        "shareCode": "M01-6WXAY-Y951",
+        "updatedAt": "2026-12-18T11:55:26.599+00:00"
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "slug": "x9-maverick",
       "name": "X9 Maverick",
       "class": "AR",
@@ -1558,11 +1600,11 @@
           }
         ],
         "shareCode": "A04-B6F7J-TY4B1",
-        "updatedAt": "2026-12-17T12:17:00.715+00:00"
+        "updatedAt": "2026-12-18T11:55:28.002+00:00"
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "slug": "hawker-hx",
       "name": "Hawker HX",
       "class": "SR",
@@ -1600,11 +1642,11 @@
           }
         ],
         "shareCode": "R05-E41LI-5T311",
-        "updatedAt": "2026-12-17T12:17:02.012+00:00"
+        "updatedAt": "2026-12-18T11:55:27.707+00:00"
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "slug": "strider-300",
       "name": "Strider 300",
       "class": "SR",
@@ -1646,13 +1688,13 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "slug": "velox-5-7",
       "name": "Velox 5.7",
       "class": "Pistols",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#15 Close range",
+      "role": "#16 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/velox-5-7",
       "icons": [
@@ -1663,8 +1705,8 @@
         "label": "Close range",
         "attachments": [
           {
-            "slot": "Barrel",
-            "name": "Velox 5.7 Carbine Chassis"
+            "slot": "Muzzle",
+            "name": "Monolithic Suppressor"
           },
           {
             "slot": "Underbarrel",
@@ -1684,17 +1726,17 @@
           }
         ],
         "shareCode": "P02-2R3RC-LU31",
-        "updatedAt": "2026-12-17T12:17:01.174+00:00"
+        "updatedAt": "2026-12-18T11:55:27.185+00:00"
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "slug": "1911",
       "name": "1911",
       "class": "Pistols",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#16 Close range",
+      "role": "#17 Close range",
       "change": null,
       "url": "https://metaradar.gg/blackops7/weapons/1911",
       "icons": [
@@ -1726,11 +1768,11 @@
           }
         ],
         "shareCode": "P07-5XHFB-BFTJ1",
-        "updatedAt": "2026-12-17T12:17:01.191+00:00"
+        "updatedAt": "2026-12-18T11:55:27.418+00:00"
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "slug": "vs-recon",
       "name": "VS Recon",
       "class": "SR",
@@ -1768,11 +1810,11 @@
           }
         ],
         "shareCode": "R01-91MWF-2SQ11",
-        "updatedAt": "2026-12-17T12:17:03.515+00:00"
+        "updatedAt": "2026-12-18T11:55:29.171+00:00"
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "slug": "warden-308",
       "name": "Warden 308",
       "class": "MR",
@@ -1810,7 +1852,7 @@
           }
         ],
         "shareCode": "M02-QMDD9-IK6J1",
-        "updatedAt": "2026-12-17T12:17:04.775+00:00"
+        "updatedAt": "2026-12-18T11:55:29.365+00:00"
       }
     }
   ]

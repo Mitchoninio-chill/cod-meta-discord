@@ -11,8 +11,8 @@
     "shortName": "Warzone",
     "url": "https://metaradar.gg/"
   },
-  "season": "Season 1",
-  "updatedAt": "2026-12-17T12:16:29.508+00:00",
+  "season": "Season 1 Reloaded",
+  "updatedAt": "2026-12-18T11:55:04.077+00:00",
   "latestPatch": {
     "title": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
     "date": "2026-12-02",
@@ -92,7 +92,7 @@
           }
         ],
         "shareCode": "S01-45M6A-PN11",
-        "updatedAt": "2026-12-17T12:17:11.527+00:00"
+        "updatedAt": "2026-12-18T11:55:34.837+00:00"
       }
     },
     {
@@ -134,7 +134,7 @@
           }
         ],
         "shareCode": "A04-2TKF8-253WD-11",
-        "updatedAt": "2026-12-17T12:17:11.549+00:00"
+        "updatedAt": "2026-12-18T11:55:34.808+00:00"
       }
     },
     {
@@ -176,7 +176,7 @@
           }
         ],
         "shareCode": "S05-3LZ4W-1YY11",
-        "updatedAt": "2026-12-17T12:17:11.53+00:00"
+        "updatedAt": "2026-12-18T11:55:34.814+00:00"
       }
     },
     {
@@ -218,7 +218,7 @@
           }
         ],
         "shareCode": "R04-3K9Y5-JTFYN-8S51",
-        "updatedAt": "2026-12-17T12:17:11.503+00:00"
+        "updatedAt": "2026-12-18T11:55:34.85+00:00"
       }
     },
     {
@@ -260,7 +260,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-17T12:16:29.07+00:00"
+        "updatedAt": "2026-12-18T11:55:03.92+00:00"
       }
     },
     {
@@ -302,53 +302,11 @@
           }
         ],
         "shareCode": "S03-3K9Y5-L7T46-8711",
-        "updatedAt": "2026-12-17T12:17:12.848+00:00"
+        "updatedAt": "2026-12-18T11:55:35.721+00:00"
       }
     },
     {
       "rank": 7,
-      "slug": "wz-55-striga",
-      "name": "WZ.55 Striga",
-      "class": "SMG",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#4 Close range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/wz-55-striga",
-      "icons": [
-        "https://metaradar.gg/images/weapons/wz-55-striga.webp",
-        "https://metaradar.gg/icons/wz-55-striga.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "ZLR Type C"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "FTAC Silent Recon"
-          },
-          {
-            "slot": "Barrel",
-            "name": "GW Sender 500"
-          },
-          {
-            "slot": "Magazine",
-            "name": "50 Round Drum Mag"
-          },
-          {
-            "slot": "Stock",
-            "name": "Wire Stock"
-          }
-        ],
-        "shareCode": "S04-AUXZ6-DU1Q1",
-        "updatedAt": "2026-12-17T12:17:14.065+00:00"
-      }
-    },
-    {
-      "rank": 8,
       "slug": "han-86",
       "name": "HAN 86",
       "class": "AR",
@@ -386,53 +344,53 @@
           }
         ],
         "shareCode": "A03-3KB4J-BPH2Q-FL11",
-        "updatedAt": "2026-12-17T12:17:12.782+00:00"
+        "updatedAt": "2026-12-18T11:55:35.706+00:00"
+      }
+    },
+    {
+      "rank": 8,
+      "slug": "wz-55-striga",
+      "name": "WZ.55 Striga",
+      "class": "SMG",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#4 Close range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/wz-55-striga",
+      "icons": [
+        "https://metaradar.gg/images/weapons/wz-55-striga.webp",
+        "https://metaradar.gg/icons/wz-55-striga.webp"
+      ],
+      "build": {
+        "label": "Close range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "ZLR Type C"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FTAC Silent Recon"
+          },
+          {
+            "slot": "Barrel",
+            "name": "GW Sender 500"
+          },
+          {
+            "slot": "Magazine",
+            "name": "50 Round Drum Mag"
+          },
+          {
+            "slot": "Stock",
+            "name": "Wire Stock"
+          }
+        ],
+        "shareCode": "S04-AUXZ6-DU1Q1",
+        "updatedAt": "2026-12-18T11:55:36.602+00:00"
       }
     },
     {
       "rank": 9,
-      "slug": "m4",
-      "name": "M4",
-      "class": "AR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#4 Long range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/m4",
-      "icons": [
-        "https://metaradar.gg/images/weapons/m4.webp",
-        "https://metaradar.gg/icons/m4.webp"
-      ],
-      "build": {
-        "label": "Long range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "Cronen R808"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "FSS IS300"
-          },
-          {
-            "slot": "Barrel",
-            "name": "16\" Highmark Barrel"
-          },
-          {
-            "slot": "Magazine",
-            "name": "45 Round Mag"
-          },
-          {
-            "slot": "Ammunition",
-            "name": "5.56 NATO High Velocity"
-          }
-        ],
-        "shareCode": "A05-3KB4J-BPH2Q-EW11",
-        "updatedAt": "2026-12-17T12:17:14.012+00:00"
-      }
-    },
-    {
-      "rank": 10,
       "slug": "jak-12",
       "name": "JAK 12",
       "class": "SG",
@@ -470,17 +428,17 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-17T12:16:34.372+00:00"
+        "updatedAt": "2026-12-18T11:55:06.411+00:00"
       }
     },
     {
-      "rank": 11,
+      "rank": 10,
       "slug": "cronen-osprey",
       "name": "Cronen Osprey",
       "class": "AR",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#5 Long range",
+      "role": "#4 Long range",
       "change": null,
       "url": "https://metaradar.gg/warzone/weapons/cronen-osprey",
       "icons": [
@@ -512,7 +470,49 @@
           }
         ],
         "shareCode": "A02-2TKF8-24ZCN-11",
-        "updatedAt": "2026-12-17T12:17:14.15+00:00"
+        "updatedAt": "2026-12-18T11:55:36.612+00:00"
+      }
+    },
+    {
+      "rank": 11,
+      "slug": "m4",
+      "name": "M4",
+      "class": "AR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#5 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/m4",
+      "icons": [
+        "https://metaradar.gg/images/weapons/m4.webp",
+        "https://metaradar.gg/icons/m4.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "Cronen R808"
+          },
+          {
+            "slot": "Muzzle",
+            "name": "FSS IS300"
+          },
+          {
+            "slot": "Barrel",
+            "name": "16\" Highmark Barrel"
+          },
+          {
+            "slot": "Magazine",
+            "name": "45 Round Mag"
+          },
+          {
+            "slot": "Ammunition",
+            "name": "5.56 NATO High Velocity"
+          }
+        ],
+        "shareCode": "A05-3KB4J-BPH2Q-EW11",
+        "updatedAt": "2026-12-18T11:55:36.576+00:00"
       }
     },
     {
@@ -554,7 +554,7 @@
           }
         ],
         "shareCode": "S06-3K9Y5-K39PZ-B911",
-        "updatedAt": "2026-12-17T12:17:15.296+00:00"
+        "updatedAt": "2026-12-18T11:55:37.526+00:00"
       }
     },
     {
@@ -596,7 +596,7 @@
           }
         ],
         "shareCode": "S08-5CPV8-3911",
-        "updatedAt": "2026-12-17T12:17:16.567+00:00"
+        "updatedAt": "2026-12-18T11:55:38.414+00:00"
       }
     },
     {
@@ -638,7 +638,7 @@
           }
         ],
         "shareCode": "R03-32TJZ-GLWAN-RF11",
-        "updatedAt": "2026-12-17T12:17:17.835+00:00"
+        "updatedAt": "2026-12-18T11:55:39.302+00:00"
       }
     },
     {
@@ -680,7 +680,7 @@
           }
         ],
         "shareCode": "B03-3KB4J-BPH2Q-EW11",
-        "updatedAt": "2026-12-17T12:17:16.756+00:00"
+        "updatedAt": "2026-12-18T11:55:38.427+00:00"
       }
     },
     {
@@ -722,7 +722,7 @@
           }
         ],
         "shareCode": "A01-23Y1W-CE5UH-11",
-        "updatedAt": "2026-12-17T12:17:14.037+00:00"
+        "updatedAt": "2026-12-18T11:55:36.615+00:00"
       }
     },
     {
@@ -764,7 +764,7 @@
           }
         ],
         "shareCode": "P02-VMGBY-353W1",
-        "updatedAt": "2026-12-17T12:17:15.576+00:00"
+        "updatedAt": "2026-12-18T11:55:37.642+00:00"
       }
     },
     {
@@ -806,7 +806,7 @@
           }
         ],
         "shareCode": "L03-3KAR8-MWQ56-JH11",
-        "updatedAt": "2026-12-17T12:17:16.83+00:00"
+        "updatedAt": "2026-12-18T11:55:38.519+00:00"
       }
     },
     {
@@ -848,7 +848,7 @@
           }
         ],
         "shareCode": "B04-26ERW-3NI1L-11",
-        "updatedAt": "2026-12-17T12:17:12.793+00:00"
+        "updatedAt": "2026-12-18T11:55:35.736+00:00"
       }
     },
     {
@@ -890,7 +890,7 @@
           }
         ],
         "shareCode": "C03-FTTCP-X11",
-        "updatedAt": "2026-12-17T12:17:16.638+00:00"
+        "updatedAt": "2026-12-18T11:55:38.404+00:00"
       }
     },
     {
@@ -932,7 +932,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-17T12:16:36.208+00:00"
+        "updatedAt": "2026-12-18T11:55:08.742+00:00"
       }
     },
     {
@@ -970,7 +970,7 @@
           }
         ],
         "shareCode": "P03-3YHFT-QL11",
-        "updatedAt": "2026-12-17T12:17:18.064+00:00"
+        "updatedAt": "2026-12-18T11:55:39.321+00:00"
       }
     },
     {
@@ -1012,7 +1012,7 @@
           }
         ],
         "shareCode": "A09-3KB4J-C2AT3-3P11",
-        "updatedAt": "2026-12-17T12:17:19.131+00:00"
+        "updatedAt": "2026-12-18T11:55:40.161+00:00"
       }
     },
     {
@@ -1054,7 +1054,7 @@
           }
         ],
         "shareCode": "M02-2R4N6-PWBNF-11",
-        "updatedAt": "2026-12-17T12:17:18.007+00:00"
+        "updatedAt": "2026-12-18T11:55:39.447+00:00"
       }
     },
     {
@@ -1096,7 +1096,7 @@
           }
         ],
         "shareCode": "L02-VJU6U-6MEJ1",
-        "updatedAt": "2026-12-17T12:17:19.51+00:00"
+        "updatedAt": "2026-12-18T11:55:40.448+00:00"
       }
     },
     {
@@ -1138,7 +1138,7 @@
           }
         ],
         "shareCode": "C04-21WSP-A93CU-VW71",
-        "updatedAt": "2026-12-17T12:17:18.946+00:00"
+        "updatedAt": "2026-12-18T11:55:40.102+00:00"
       }
     },
     {
@@ -1180,59 +1180,17 @@
           }
         ],
         "shareCode": "P04-3K9Y5-JZM9L-T311",
-        "updatedAt": "2026-12-17T12:17:18.251+00:00"
+        "updatedAt": "2026-12-18T11:55:39.551+00:00"
       }
     },
     {
       "rank": 28,
-      "slug": "oris-8-6",
-      "name": "Oris 8.6",
-      "class": "MR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#14 Long range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/oris-8-6",
-      "icons": [
-        "https://metaradar.gg/images/weapons/oris-8-6.webp",
-        "https://metaradar.gg/icons/oris-8-6.webp"
-      ],
-      "build": {
-        "label": "Long range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "SZ Helios Holo"
-          },
-          {
-            "slot": "Barrel",
-            "name": "EXP Shadow-70 14\""
-          },
-          {
-            "slot": "Magazine",
-            "name": "20 Round Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "Bruen C-Wrap 60"
-          },
-          {
-            "slot": "Bolt",
-            "name": "Lightfire-5 Quick Bolt"
-          }
-        ],
-        "shareCode": "M01-Y1K6I-VQN55",
-        "updatedAt": "2026-12-17T12:17:19.363+00:00"
-      }
-    },
-    {
-      "rank": 29,
       "slug": "type-73",
       "name": "Type 73",
       "class": "LMG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#15 Long range",
+      "role": "#14 Long range",
       "change": null,
       "url": "https://metaradar.gg/warzone/weapons/type-73",
       "icons": [
@@ -1264,7 +1222,49 @@
           }
         ],
         "shareCode": "L04-VJU46-5X391",
-        "updatedAt": "2026-12-17T12:17:20.177+00:00"
+        "updatedAt": "2026-12-18T11:55:40.99+00:00"
+      }
+    },
+    {
+      "rank": 29,
+      "slug": "oris-8-6",
+      "name": "Oris 8.6",
+      "class": "MR",
+      "tier": "Very Good",
+      "tierLetter": "A",
+      "role": "#15 Long range",
+      "change": null,
+      "url": "https://metaradar.gg/warzone/weapons/oris-8-6",
+      "icons": [
+        "https://metaradar.gg/images/weapons/oris-8-6.webp",
+        "https://metaradar.gg/icons/oris-8-6.webp"
+      ],
+      "build": {
+        "label": "Long range",
+        "attachments": [
+          {
+            "slot": "Optic",
+            "name": "SZ Helios Holo"
+          },
+          {
+            "slot": "Barrel",
+            "name": "EXP Shadow-70 14\""
+          },
+          {
+            "slot": "Magazine",
+            "name": "20 Round Mag"
+          },
+          {
+            "slot": "Rear Grip",
+            "name": "Bruen C-Wrap 60"
+          },
+          {
+            "slot": "Bolt",
+            "name": "Lightfire-5 Quick Bolt"
+          }
+        ],
+        "shareCode": "M01-Y1K6I-VQN55",
+        "updatedAt": "2026-12-18T11:55:40.338+00:00"
       }
     },
     {
@@ -1306,7 +1306,7 @@
           }
         ],
         "shareCode": "R02-43RSL-YTSQ8-U511",
-        "updatedAt": "2026-12-17T12:17:19.27+00:00"
+        "updatedAt": "2026-12-18T11:55:40.216+00:00"
       }
     }
   ]
