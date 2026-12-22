@@ -1,5 +1,177 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>COD Meta</title><link>https://metaradar.gg/</link><description>Classement des armes et configurations - Warzone. Data by MetaRadar.</description><item><title>🎯 Warzone — TOP 10 DE LA MÉTA</title><description>**🎯 TOP 10 DES ARMES MÉTA — WARZONE**
+<rss version="2.0"><channel><title>COD Meta</title><link>https://metaradar.gg/</link><description>Classement des armes et configurations - Warzone. Data by MetaRadar.</description><item><title>🚨 Warzone — MÉTA MODIFIÉE</title><description>**🎯 TOP 10 DES ARMES MÉTA — WARZONE**
+🗓️ Mise à jour : 22/12/2026 à 13:44 UTC
+📋 Classement et configurations directement dans Discord
+
+━━━━━━━━━━━━━━━━━━
+
+**🚨 CHANGEMENTS DE LA MÉTA**
+🆕 M4 entre dans le Top 10
+❌ Cronen Osprey sort du Top 10
+
+━━━━━━━━━━━━━━━━━━
+
+**🥇 CSG-35**
+🏷️ Type : Mitraillette
+⭐ Niveau : Meta
+🎮 Utilisation : #1 Close range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Muzzle : EXP Forage-HVY
+• Underbarrel : IV-M Hand Stop
+• Magazine : 40 Round Mag
+• Rear Grip : Matuzek Fire-Pro
+• Stock : XRK Slight Stock
+
+🔢 Code de configuration : `S01-45M6A-PN11`
+
+━━━━━━━━━━━━━━━━━━
+
+**🥈 Axion**
+🏷️ Type : Fusil d'assaut
+⭐ Niveau : Meta
+🎮 Utilisation : #1 Long range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Optic : Locus PX3 Canted
+• Muzzle : FSS IS300
+• Barrel : SA DMN-L 30"
+• Underbarrel : FSS Fireline Grip
+• Magazine : 100 Round Drum
+
+🔢 Code de configuration : `A04-2TKF8-253WD-11`
+
+━━━━━━━━━━━━━━━━━━
+
+**🥉 PPSh-41**
+🏷️ Type : Mitraillette
+⭐ Niveau : Meta
+🎮 Utilisation : #2 Close range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Muzzle : FTAC Silent Recon
+• Barrel : Hanbit RDR-Tiger 50
+• Magazine : 53 Round Mag
+• Stock : MT-L5 Jinhwa
+• Laser : Schlager VISIV-5
+
+🔢 Code de configuration : `S05-3LZ4W-1YY11`
+
+━━━━━━━━━━━━━━━━━━
+
+**#4 KG-7 Vulcan**
+🏷️ Type : Fusil de précision
+⭐ Niveau : Meta
+🎮 Utilisation : #1 Sniper
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Muzzle : Gauge-12 Mono
+• Barrel : Haebang RMT762 29"
+• Stock : TT G76-RP Stock
+• Ammunition : 7.62x54mmR High Velocity
+• Bolt : KT76 Light Bolt
+
+🔢 Code de configuration : `R04-3K9Y5-JTFYN-8S51`
+
+━━━━━━━━━━━━━━━━━━
+
+**#5 Mosin-Nagant**
+🏷️ Type : Fusil tactique
+⭐ Niveau : Meta
+🎮 Utilisation : #2 Long range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Optic : Schlager 7X
+• Muzzle : FTAC Silent Recon
+• Barrel : Mosin K025 Barrel
+• Laser : XRK Clutch-LS
+• Ammunition : 7.62x54mmR High Velocity
+
+🔢 Code de configuration : non fourni par MetaRadar
+
+━━━━━━━━━━━━━━━━━━
+
+**#6 VEL 46**
+🏷️ Type : Mitraillette
+⭐ Niveau : Very Good
+🎮 Utilisation : #3 Close range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Muzzle : TA TacPro-56
+• Barrel : RV-B V2 Barrel
+• Underbarrel : FSS Fireline Grip
+• Stock : EXP U-Turn Stock
+• Ammunition : 4.6x30mm High Velocity
+
+🔢 Code de configuration : `S03-3K9Y5-L7T46-8711`
+
+━━━━━━━━━━━━━━━━━━
+
+**#7 HAN 86**
+🏷️ Type : Fusil d'assaut
+⭐ Niveau : Very Good
+🎮 Utilisation : #3 Long range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Optic : Cronen R808
+• Muzzle : FSS IS300
+• Barrel : Hanbit Lightning-7 465mm
+• Magazine : 45 Round Mag
+• Ammunition : 5.56 NATO High Velocity
+
+🔢 Code de configuration : `A03-3KB4J-BPH2Q-FL11`
+
+━━━━━━━━━━━━━━━━━━
+
+**#8 WZ.55 Striga**
+🏷️ Type : Mitraillette
+⭐ Niveau : Very Good
+🎮 Utilisation : #4 Close range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Optic : ZLR Type C
+• Muzzle : FTAC Silent Recon
+• Barrel : GW Sender 500
+• Magazine : 50 Round Drum Mag
+• Stock : Wire Stock
+
+🔢 Code de configuration : `S04-AUXZ6-DU1Q1`
+
+━━━━━━━━━━━━━━━━━━
+
+**#9 JAK 12**
+🏷️ Type : Fusil à pompe
+⭐ Niveau : Very Good
+🎮 Utilisation : #5 Close range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Muzzle : FTAC LTS-707
+• Barrel : XRK Rev-1200
+• Underbarrel : Mire-50 Tac Grip
+• Magazine : 30 Round Drum
+• Laser : QFL-S4.5
+
+🔢 Code de configuration : non fourni par MetaRadar
+
+━━━━━━━━━━━━━━━━━━
+
+**#10 M4**
+🏷️ Type : Fusil d'assaut
+⭐ Niveau : Very Good
+🎮 Utilisation : #4 Long range
+
+**🧩 ACCESSOIRES À ÉQUIPER**
+• Optic : Cronen R808
+• Muzzle : FSS IS300
+• Barrel : 16" Highmark Barrel
+• Magazine : 45 Round Mag
+• Ammunition : 5.56 NATO High Velocity
+
+🔢 Code de configuration : `A05-3KB4J-BPH2Q-EW11`
+
+━━━━━━━━━━━━━━━━━━
+
+[🔗 Source et détails complémentaires : MetaRadar](https://metaradar.gg/)</description><link>https://metaradar.gg/</link><guid isPermaLink="false">8572899e0ebe249e8fad4e82fe69bec93126b994649a4cb98fd77c803000a6ef</guid><pubDate>Tue, 22 Dec 2026 13:44:46 +0000</pubDate></item><item><title>🎯 Warzone — TOP 10 DE LA MÉTA</title><description>**🎯 TOP 10 DES ARMES MÉTA — WARZONE**
 🗓️ Mise à jour : 18/12/2026 à 13:36 UTC
 📋 Classement et configurations directement dans Discord
 
