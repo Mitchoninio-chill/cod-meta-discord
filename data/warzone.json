@@ -12,7 +12,7 @@
     "url": "https://metaradar.gg/"
   },
   "season": "Season 1 Reloaded",
-  "updatedAt": "2026-12-24T13:19:36.371+00:00",
+  "updatedAt": "2026-12-25T12:59:46.116+00:00",
   "latestPatch": {
     "title": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
     "date": "2026-12-02",
@@ -92,7 +92,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:37.982+00:00"
+        "updatedAt": "2026-12-25T12:59:47.616+00:00"
       }
     },
     {
@@ -134,7 +134,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:36.007+00:00"
+        "updatedAt": "2026-12-25T12:59:46.1+00:00"
       }
     },
     {
@@ -176,7 +176,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:35.925+00:00"
+        "updatedAt": "2026-12-25T12:59:46+00:00"
       }
     },
     {
@@ -218,7 +218,7 @@
           }
         ],
         "shareCode": "A03-3KB4J-BPH2S-7U11",
-        "updatedAt": "2026-12-24T13:20:16.187+00:00"
+        "updatedAt": "2026-12-25T13:00:16.517+00:00"
       }
     },
     {
@@ -260,7 +260,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:35.935+00:00"
+        "updatedAt": "2026-12-25T12:59:45.846+00:00"
       }
     },
     {
@@ -302,7 +302,7 @@
           }
         ],
         "shareCode": "R04-3K9Y5-JTFYN-8S51",
-        "updatedAt": "2026-12-24T13:20:16.376+00:00"
+        "updatedAt": "2026-12-25T13:00:16.691+00:00"
       }
     },
     {
@@ -344,7 +344,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:39.195+00:00"
+        "updatedAt": "2026-12-25T12:59:48.923+00:00"
       }
     },
     {
@@ -386,7 +386,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:37.922+00:00"
+        "updatedAt": "2026-12-25T12:59:47.747+00:00"
       }
     },
     {
@@ -428,7 +428,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:38.247+00:00"
+        "updatedAt": "2026-12-25T12:59:47.772+00:00"
       }
     },
     {
@@ -512,7 +512,7 @@
           }
         ],
         "shareCode": "A05-3KB4J-BPH2Q-EW11",
-        "updatedAt": "2026-12-24T13:20:16.206+00:00"
+        "updatedAt": "2026-12-25T13:00:16.607+00:00"
       }
     },
     {
@@ -554,7 +554,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:39.493+00:00"
+        "updatedAt": "2026-12-25T12:59:48.949+00:00"
       }
     },
     {
@@ -596,7 +596,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:39.689+00:00"
+        "updatedAt": "2026-12-25T12:59:48.804+00:00"
       }
     },
     {
@@ -638,7 +638,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:39.692+00:00"
+        "updatedAt": "2026-12-25T12:59:48.977+00:00"
       }
     },
     {
@@ -680,7 +680,7 @@
           }
         ],
         "shareCode": "R03-32TJZ-GLWAN-RF11",
-        "updatedAt": "2026-12-24T13:20:15.069+00:00"
+        "updatedAt": "2026-12-25T13:00:15.664+00:00"
       }
     },
     {
@@ -764,7 +764,7 @@
           }
         ],
         "shareCode": "B03-3KBRP-XM6II-X711",
-        "updatedAt": "2026-12-24T13:20:15.084+00:00"
+        "updatedAt": "2026-12-25T13:00:15.663+00:00"
       }
     },
     {
@@ -932,7 +932,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:41.32+00:00"
+        "updatedAt": "2026-12-25T12:59:50.15+00:00"
       }
     },
     {
@@ -979,54 +979,12 @@
     },
     {
       "rank": 23,
-      "slug": "50-gs",
-      "name": ".50 GS",
-      "class": "Pistols",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#8 Close range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/50-gs",
-      "icons": [
-        "https://metaradar.gg/images/weapons/50-gs.webp",
-        "https://metaradar.gg/icons/50-gs.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "KV Corsac Holo"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "Bruen Retort .50"
-          },
-          {
-            "slot": "Magazine",
-            "name": "25 Round Drum Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "TT Iron Guard Kit"
-          },
-          {
-            "slot": "Laser",
-            "name": "Corvus Aves-3"
-          }
-        ],
-        "shareCode": "P02-VMGBY-353W1",
-        "updatedAt": "2026-12-24T13:08:01.1+00:00"
-      }
-    },
-    {
-      "rank": 24,
       "slug": "krait-p68",
       "name": "Krait P68",
       "class": "Pistols",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#9 Close range",
+      "role": "#8 Close range",
       "change": null,
       "url": "https://metaradar.gg/warzone/weapons/krait-p68",
       "icons": [
@@ -1058,17 +1016,17 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:42.157+00:00"
+        "updatedAt": "2026-12-25T12:59:51.133+00:00"
       }
     },
     {
-      "rank": 25,
+      "rank": 24,
       "slug": "rezi-12",
       "name": "Rezi 12",
       "class": "SG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#10 Close range",
+      "role": "#9 Close range",
       "change": null,
       "url": "https://metaradar.gg/warzone/weapons/rezi-12",
       "icons": [
@@ -1100,11 +1058,11 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:42.597+00:00"
+        "updatedAt": "2026-12-25T12:59:51.384+00:00"
       }
     },
     {
-      "rank": 26,
+      "rank": 25,
       "slug": "oris-8-6",
       "name": "Oris 8.6",
       "class": "MR",
@@ -1146,7 +1104,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 26,
       "slug": "signal-50",
       "name": "Signal 50",
       "class": "SR",
@@ -1188,13 +1146,13 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 27,
       "slug": "warlord",
       "name": "Warlord",
       "class": "SG",
       "tier": "Very Good",
       "tierLetter": "A",
-      "role": "#11 Close range",
+      "role": "#10 Close range",
       "change": null,
       "url": "https://metaradar.gg/warzone/weapons/warlord",
       "icons": [
@@ -1226,91 +1184,7 @@
           }
         ],
         "shareCode": null,
-        "updatedAt": "2026-12-24T13:19:42.825+00:00"
-      }
-    },
-    {
-      "rank": 29,
-      "slug": "mar-9",
-      "name": "MAR-9",
-      "class": "MR",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#15 Long range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/mar-9",
-      "icons": [
-        "https://metaradar.gg/images/weapons/mar-9.webp",
-        "https://metaradar.gg/icons/mar-9.webp"
-      ],
-      "build": {
-        "label": "Long range",
-        "attachments": [
-          {
-            "slot": "Optic",
-            "name": "Locus PX3 Canted"
-          },
-          {
-            "slot": "Muzzle",
-            "name": "EXP Undertow Gen. 2"
-          },
-          {
-            "slot": "Barrel",
-            "name": "LM Class 6 HBL"
-          },
-          {
-            "slot": "Magazine",
-            "name": "30 Round Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "Hanbit Wrap 76"
-          }
-        ],
-        "shareCode": "M02-2R4N6-PWBNF-11",
-        "updatedAt": "2026-12-24T13:08:03.023+00:00"
-      }
-    },
-    {
-      "rank": 30,
-      "slug": "sang-9mm",
-      "name": "Sang 9mm",
-      "class": "Pistols",
-      "tier": "Very Good",
-      "tierLetter": "A",
-      "role": "#12 Close range",
-      "change": null,
-      "url": "https://metaradar.gg/warzone/weapons/sang-9mm",
-      "icons": [
-        "https://metaradar.gg/images/weapons/sang-9mm.webp",
-        "https://metaradar.gg/icons/sang-9mm.webp"
-      ],
-      "build": {
-        "label": "Close range",
-        "attachments": [
-          {
-            "slot": "Muzzle",
-            "name": "SFO Proto-33"
-          },
-          {
-            "slot": "Barrel",
-            "name": "TT CP-9mm Barrel"
-          },
-          {
-            "slot": "Magazine",
-            "name": "17 Round Mag"
-          },
-          {
-            "slot": "Rear Grip",
-            "name": "XRK M-Line Grip"
-          },
-          {
-            "slot": "Ammunition",
-            "name": "9mm Parabellum High Velocity"
-          }
-        ],
-        "shareCode": "P04-3K9Y5-JZM9L-T311",
-        "updatedAt": "2026-12-24T13:08:03.191+00:00"
+        "updatedAt": "2026-12-25T12:59:51.344+00:00"
       }
     }
   ]
